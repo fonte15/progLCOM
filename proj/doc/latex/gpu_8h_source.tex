@@ -1,0 +1,24 @@
+\doxysection{gpu.\+h}
+\hypertarget{gpu_8h_source}{}\label{gpu_8h_source}\index{controller/video/gpu.h@{controller/video/gpu.h}}
+\mbox{\hyperlink{gpu_8h}{Go to the documentation of this file.}}
+\begin{DoxyCode}{0}
+\DoxyCodeLine{00001\ \textcolor{preprocessor}{\#ifndef\ \_GPU\_H}}
+\DoxyCodeLine{00002\ \textcolor{preprocessor}{\#define\ \_GPU\_H}}
+\DoxyCodeLine{00003\ }
+\DoxyCodeLine{00004\ \textcolor{preprocessor}{\#include\ <lcom/lcf.h>}}
+\DoxyCodeLine{00005\ }
+\DoxyCodeLine{00006\ \textcolor{preprocessor}{\#define\ VBE\_DEFAULT\_MODE\ 0x115}}
+\DoxyCodeLine{00007\ }
+\DoxyCodeLine{00008\ \textcolor{keyword}{extern}\ vbe\_mode\_info\_t\ \mbox{\hyperlink{gpu_8c_a7711b1ebe1b9fd81b0fffba46f6715ee}{vbe\_mode\_info}};}
+\DoxyCodeLine{00009\ }
+\DoxyCodeLine{00010\ int\ (\mbox{\hyperlink{gpu_8c_a16d73f78d19c944e160e8b3e7024f0cd}{set\_graphic\_mode}})(uint16\_t\ mode);}
+\DoxyCodeLine{00011\ int\ (\mbox{\hyperlink{gpu_8c_a882bd17aaa930f577c3cd8c929fa81d0}{set\_video\_mem}})(uint16\_t\ mode,\ uint8\_t\ **video\_mem);}
+\DoxyCodeLine{00012\ \textcolor{keywordtype}{void}\ \mbox{\hyperlink{gpu_8h_a090f1c130c849b712e17e0cca9ee2edd}{parse\_color}}(uint32\_t\ color,\ uint32\_t\ *parsed\_color);}
+\DoxyCodeLine{00013\ int\ (\mbox{\hyperlink{gpu_8c_a8c2d4cdc941033477f923a47ad36c06f}{draw\_hline}})(uint16\_t\ x,\ uint16\_t\ y,\ uint16\_t\ len,\ uint32\_t\ color,\ uint8\_t\ *video\_mem);}
+\DoxyCodeLine{00014\ int\ (\mbox{\hyperlink{gpu_8c_a03b85c635ec35255f95e85a205efe34b}{draw\_rectangle}})(uint16\_t\ x,\ uint16\_t\ y,\ uint16\_t\ width,\ uint16\_t\ height,\ uint32\_t\ color,\ uint8\_t\ *video\_mem);}
+\DoxyCodeLine{00015\ int\ (\mbox{\hyperlink{gpu_8c_a55d8a2a2dbadca9018819c0dac968e1b}{paint\_pixel}})(uint16\_t\ x,\ uint16\_t\ y,\ uint32\_t\ color,\ uint8\_t\ *video\_mem);}
+\DoxyCodeLine{00016\ int(\mbox{\hyperlink{gpu_8c_a5bca578394f002ea5f56a37583e948ca}{draw\_xpm}})(uint8\_t\ *xpm\_map,\ xpm\_image\_t\ img,\ uint16\_t\ x,\ uint16\_t\ y,\ uint8\_t\ *video\_mem);}
+\DoxyCodeLine{00017\ }
+\DoxyCodeLine{00018\ \textcolor{preprocessor}{\#endif}}
+
+\end{DoxyCode}

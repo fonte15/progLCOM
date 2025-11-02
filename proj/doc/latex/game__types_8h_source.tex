@@ -1,0 +1,74 @@
+\doxysection{game\+\_\+types.\+h}
+\hypertarget{game__types_8h_source}{}\label{game__types_8h_source}\index{model/game\_types.h@{model/game\_types.h}}
+\mbox{\hyperlink{game__types_8h}{Go to the documentation of this file.}}
+\begin{DoxyCode}{0}
+\DoxyCodeLine{00001\ }
+\DoxyCodeLine{00005\ }
+\DoxyCodeLine{00006\ \textcolor{preprocessor}{\#ifndef\ GAME\_TYPES\_H}}
+\DoxyCodeLine{00007\ \textcolor{preprocessor}{\#define\ GAME\_TYPES\_H}}
+\DoxyCodeLine{00008\ }
+\DoxyCodeLine{00009\ \textcolor{preprocessor}{\#include\ <stdint.h>}}
+\DoxyCodeLine{00010\ \textcolor{preprocessor}{\#include\ <stdbool.h>}}
+\DoxyCodeLine{00011\ }
+\DoxyCodeLine{00013\ \textcolor{preprocessor}{\#define\ MAX\_SNAKE\_LENGTH\ 30}}
+\DoxyCodeLine{00014\ }
+\DoxyCodeLine{00018\ \textcolor{keyword}{typedef}\ \textcolor{keyword}{enum}\ \{}
+\DoxyCodeLine{00019\ \ \ \ \ \mbox{\hyperlink{game__types_8h_a224b9163917ac32fc95a60d8c1eec3aaaba595d8bca8bc5e67c37c0a9d89becfa}{UP}},\ \ \ \ \ }
+\DoxyCodeLine{00020\ \ \ \ \ \mbox{\hyperlink{game__types_8h_a224b9163917ac32fc95a60d8c1eec3aaa9b0b4a95b99523966e0e34ffdadac9da}{DOWN}},\ \ \ }
+\DoxyCodeLine{00021\ \ \ \ \ \mbox{\hyperlink{game__types_8h_a224b9163917ac32fc95a60d8c1eec3aaadb45120aafd37a973140edee24708065}{LEFT}},\ \ \ }
+\DoxyCodeLine{00022\ \ \ \ \ \mbox{\hyperlink{game__types_8h_a224b9163917ac32fc95a60d8c1eec3aaaec8379af7490bb9eaaf579cf17876f38}{RIGHT}}\ \ \ }
+\DoxyCodeLine{00023\ \}\ \mbox{\hyperlink{game__types_8h_a224b9163917ac32fc95a60d8c1eec3aa}{Direction}};}
+\DoxyCodeLine{00024\ }
+\DoxyCodeLine{00028\ \textcolor{keyword}{typedef}\ \textcolor{keyword}{enum}\ \{}
+\DoxyCodeLine{00029\ \ \ \ \ \mbox{\hyperlink{game__types_8h_a7899b65f1ea0f655e4bbf8d2a5714285ac22743f1fc74de09544ecc9bab74a17b}{MAIN\_MENU}},\ \ \ \ \ \ \ \ \ \ \ \ }
+\DoxyCodeLine{00030\ \ \ \ \ \mbox{\hyperlink{game__types_8h_a7899b65f1ea0f655e4bbf8d2a5714285a1061be6c3fb88d32829cba6f6b2be304}{RUNNING}},\ \ \ \ \ \ \ \ \ \ \ \ \ \ }
+\DoxyCodeLine{00031\ \ \ \ \ \mbox{\hyperlink{game__types_8h_a7899b65f1ea0f655e4bbf8d2a5714285ad4bb05915de3c370d3a33d4f51389655}{PAUSED}},\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ }
+\DoxyCodeLine{00032\ \ \ \ \ \mbox{\hyperlink{game__types_8h_a7899b65f1ea0f655e4bbf8d2a5714285aad9dee005a3d0f9137b2ac1e0869f89b}{TIMEOUT}},\ \ \ \ \ \ \ \ \ \ \ \ \ \ }
+\DoxyCodeLine{00033\ \ \ \ \ \mbox{\hyperlink{game__types_8h_a7899b65f1ea0f655e4bbf8d2a5714285ae9a77a3a0c4ea729fc925efee9dae390}{INSTRUCTIONS\_SCREEN}},\ \ }
+\DoxyCodeLine{00034\ \ \ \ \ \mbox{\hyperlink{game__types_8h_a7899b65f1ea0f655e4bbf8d2a5714285a871723195985a4ae22d7e10d99bf8a00}{GAME\_OVER}},\ \ \ \ \ \ \ \ \ \ \ \ }
+\DoxyCodeLine{00035\ \ \ \ \ \mbox{\hyperlink{game__types_8h_a7899b65f1ea0f655e4bbf8d2a5714285a7690b021f467450541d8d89123429d40}{SHUTDOWN}}\ \ \ \ \ \ \ \ \ \ \ \ \ \ }
+\DoxyCodeLine{00036\ \}\ \mbox{\hyperlink{game__types_8h_a7899b65f1ea0f655e4bbf8d2a5714285}{GameState}};}
+\DoxyCodeLine{00037\ }
+\DoxyCodeLine{00041\ \textcolor{keyword}{typedef}\ \textcolor{keyword}{struct\ }\{}
+\DoxyCodeLine{00042\ \ \ \ \ uint16\_t\ \mbox{\hyperlink{struct_position_a4dde988b1b2adba65ae3efa69f65d960}{x}},\ \mbox{\hyperlink{struct_position_ab0580f504a7428539be299fa71565f30}{y}};}
+\DoxyCodeLine{00043\ \}\ \mbox{\hyperlink{struct_position}{Position}};}
+\DoxyCodeLine{00044\ }
+\DoxyCodeLine{00048\ \textcolor{keyword}{typedef}\ \textcolor{keyword}{struct\ }\{}
+\DoxyCodeLine{00049\ \ \ \ \ \mbox{\hyperlink{struct_position}{Position}}\ \mbox{\hyperlink{struct_snake_acb16319558c87767acbc50bb54d7816e}{body}}[\mbox{\hyperlink{game__types_8h_a3b57363c10b62b64db916289b0437cfb}{MAX\_SNAKE\_LENGTH}}];\ }
+\DoxyCodeLine{00050\ \ \ \ \ uint16\_t\ \mbox{\hyperlink{struct_snake_a1892eba2086d12ac2b09005aeb09ea3b}{length}};\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ }
+\DoxyCodeLine{00051\ \ \ \ \ \mbox{\hyperlink{game__types_8h_a224b9163917ac32fc95a60d8c1eec3aa}{Direction}}\ \mbox{\hyperlink{struct_snake_a58d94fa8f7ddf189cd6eabdea4f2346c}{dir}};\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ }
+\DoxyCodeLine{00052\ \}\ \mbox{\hyperlink{struct_snake}{Snake}};}
+\DoxyCodeLine{00053\ }
+\DoxyCodeLine{00057\ \textcolor{keyword}{typedef}\ \textcolor{keyword}{struct\ }\{}
+\DoxyCodeLine{00058\ \ \ \ \ \mbox{\hyperlink{struct_position}{Position}}\ \mbox{\hyperlink{struct_food_af19123349fec94cf3a08cafa7101240e}{pos}};\ }
+\DoxyCodeLine{00059\ \ \ \ \ \textcolor{keywordtype}{bool}\ \mbox{\hyperlink{struct_food_a03c996f9fcf0e10baeb3e700be0c409a}{active}};\ \ }
+\DoxyCodeLine{00060\ \}\ \mbox{\hyperlink{struct_food}{Food}};}
+\DoxyCodeLine{00061\ }
+\DoxyCodeLine{00065\ \textcolor{keyword}{typedef}\ \textcolor{keyword}{struct\ }\{}
+\DoxyCodeLine{00066\ \ \ \ \ \mbox{\hyperlink{struct_snake}{Snake}}\ \mbox{\hyperlink{struct_game_ab23aaf2f684028997dd58d18f3f10e4d}{snake}};\ \ \ \ \ \ \ \ }
+\DoxyCodeLine{00067\ \ \ \ \ \mbox{\hyperlink{struct_food}{Food}}\ \mbox{\hyperlink{struct_game_aa959bafb16384e97ba8e2a799664a2e6}{food}};\ \ \ \ \ \ \ \ \ \ }
+\DoxyCodeLine{00068\ \ \ \ \ \mbox{\hyperlink{game__types_8h_a7899b65f1ea0f655e4bbf8d2a5714285}{GameState}}\ \mbox{\hyperlink{struct_game_a25362b33bad9ff6222dc40646c411649}{state}};\ \ \ \ }
+\DoxyCodeLine{00069\ \ \ \ \ uint32\_t\ \mbox{\hyperlink{struct_game_abe902382ebcf927bbba5c0d47bf53138}{score}};\ \ \ \ \ }
+\DoxyCodeLine{00070\ \}\ \mbox{\hyperlink{struct_game}{Game}};}
+\DoxyCodeLine{00071\ }
+\DoxyCodeLine{00075\ \textcolor{keyword}{typedef}\ \textcolor{keyword}{enum}\ \{}
+\DoxyCodeLine{00076\ \ \ \ \ \mbox{\hyperlink{game__types_8h_a738419ee04f7ab8147651b3c9cc05bdcaccab244294e0e1bcded736405b2db375}{START\_GAME}},\ \ \ \ }
+\DoxyCodeLine{00077\ \ \ \ \ \mbox{\hyperlink{game__types_8h_a738419ee04f7ab8147651b3c9cc05bdca2a3b2d79801adcf99fc1d4565dc6f825}{INSTRUCTIONS}},\ \ }
+\DoxyCodeLine{00078\ \ \ \ \ \mbox{\hyperlink{game__types_8h_a738419ee04f7ab8147651b3c9cc05bdca7a10b5d68d31711288e1fe0fa17dbf4f}{EXIT}}\ \ \ \ \ \ \ \ \ \ \ }
+\DoxyCodeLine{00079\ \}\ \mbox{\hyperlink{game__types_8h_a738419ee04f7ab8147651b3c9cc05bdc}{MainMenuOption}};}
+\DoxyCodeLine{00080\ }
+\DoxyCodeLine{00084\ \textcolor{keyword}{typedef}\ \textcolor{keyword}{enum}\ \{}
+\DoxyCodeLine{00085\ \ \ \ \ \mbox{\hyperlink{game__types_8h_a38fb6fe133d5163bbb2c8e039b5ad855ae55bc37ef3791f12390d9041a91634c5}{RESTART\_GAME}},\ \ \ \ \ \ \ }
+\DoxyCodeLine{00086\ \ \ \ \ \mbox{\hyperlink{game__types_8h_a38fb6fe133d5163bbb2c8e039b5ad855aec0bd62726fac2fa94ec751530e0c413}{MAIN\_MENU\_SELECTED}},\ }
+\DoxyCodeLine{00087\ \ \ \ \ \mbox{\hyperlink{game__types_8h_a38fb6fe133d5163bbb2c8e039b5ad855a4bf4cbde18067e0600c7c8a7a30ba316}{EXIT\_GAME}}\ \ \ \ \ \ \ \ \ \ \ }
+\DoxyCodeLine{00088\ \}\ \mbox{\hyperlink{game__types_8h_a38fb6fe133d5163bbb2c8e039b5ad855}{GameOverOption}};}
+\DoxyCodeLine{00089\ }
+\DoxyCodeLine{00093\ \textcolor{keyword}{typedef}\ \textcolor{keyword}{enum}\ \{}
+\DoxyCodeLine{00094\ \ \ \ \ \mbox{\hyperlink{game__types_8h_af5115f47dee09c26ffa3256dce1ee038a683f041c352085d1a5b8af7b28c73cee}{CONTINUE\_GAME}},\ \ \ \ \ \ \ \ \ \ }
+\DoxyCodeLine{00095\ \ \ \ \ \mbox{\hyperlink{game__types_8h_af5115f47dee09c26ffa3256dce1ee038a00e655ffe6a52403e556b11b2d104f37}{RESTART\_GAME\_FROM\_PAUSE}},}
+\DoxyCodeLine{00096\ \ \ \ \ \mbox{\hyperlink{game__types_8h_af5115f47dee09c26ffa3256dce1ee038aa2f89e0209c22d2fd7add2cd40ae5d01}{EXIT\_TO\_MAIN\_MENU}}\ \ \ \ \ \ \ }
+\DoxyCodeLine{00097\ \}\ \mbox{\hyperlink{game__types_8h_af5115f47dee09c26ffa3256dce1ee038}{GamePaused}};}
+\DoxyCodeLine{00098\ }
+\DoxyCodeLine{00099\ \textcolor{preprocessor}{\#endif\ }\textcolor{comment}{//\ GAME\_TYPES\_H}}
+
+\end{DoxyCode}

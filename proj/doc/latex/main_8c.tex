@@ -1,0 +1,128 @@
+\doxysection{main.\+c File Reference}
+\hypertarget{main_8c}{}\label{main_8c}\index{main.c@{main.c}}
+{\ttfamily \#include $<$lcom/lcf.\+h$>$}\newline
+{\ttfamily \#include $<$lcom/timer.\+h$>$}\newline
+{\ttfamily \#include $<$stdbool.\+h$>$}\newline
+{\ttfamily \#include $<$stdint.\+h$>$}\newline
+{\ttfamily \#include "{}controller/keyboard/keyboard.\+h"{}}\newline
+{\ttfamily \#include "{}controller/timer/i8254.\+h"{}}\newline
+{\ttfamily \#include "{}controller/video/gpu.\+h"{}}\newline
+{\ttfamily \#include "{}model/game.\+h"{}}\newline
+{\ttfamily \#include "{}view/view.\+h"{}}\newline
+\doxysubsubsection*{Functions}
+\begin{DoxyCompactItemize}
+\item 
+int \mbox{\hyperlink{main_8c_a0ddf1224851353fc92bfbff6f499fa97}{main}} (int argc, char \texorpdfstring{$\ast$}{*}argv\mbox{[}$\,$\mbox{]})
+\begin{DoxyCompactList}\small\item\em Entry point for the game project. \end{DoxyCompactList}\item 
+int \mbox{\hyperlink{main_8c_ae68fe4ee1253ae82d9f993e8ec18cc0c}{constructor}} (uint8\+\_\+t \texorpdfstring{$\ast$}{*}irq\+\_\+set\+\_\+keyboard, uint8\+\_\+t \texorpdfstring{$\ast$}{*}irq\+\_\+set\+\_\+timer)
+\begin{DoxyCompactList}\small\item\em Initializes the video mode, frame buffers, and subscribes timer/keyboard interrupts. \end{DoxyCompactList}\item 
+int \mbox{\hyperlink{main_8c_a4797939dd22ebc1889f58ea64f5a4eff}{destructor}} ()
+\begin{DoxyCompactList}\small\item\em Cleans up resources, unsubscribes interrupts and exits video mode. \end{DoxyCompactList}\item 
+int \mbox{\hyperlink{main_8c_a414734e82be00a5b530f88c1926d51c2}{handle\+\_\+game\+\_\+state}} (\mbox{\hyperlink{struct_game}{Game}} \texorpdfstring{$\ast$}{*}current\+Game, \mbox{\hyperlink{game__types_8h_a738419ee04f7ab8147651b3c9cc05bdc}{Main\+Menu\+Option}} \texorpdfstring{$\ast$}{*}selected\+Option\+Main\+Menu, \mbox{\hyperlink{game__types_8h_a38fb6fe133d5163bbb2c8e039b5ad855}{Game\+Over\+Option}} \texorpdfstring{$\ast$}{*}selected\+Option\+Game\+Over, \mbox{\hyperlink{game__types_8h_af5115f47dee09c26ffa3256dce1ee038}{Game\+Paused}} \texorpdfstring{$\ast$}{*}selected\+Option\+Paused)
+\begin{DoxyCompactList}\small\item\em Handles logic depending on the current game state. \end{DoxyCompactList}\item 
+int \mbox{\hyperlink{main_8c_a7a72220d8366dd84709e79ce415862e5}{proj\+\_\+main\+\_\+loop}} (int argc, char \texorpdfstring{$\ast$}{*}argv\mbox{[}$\,$\mbox{]})
+\begin{DoxyCompactList}\small\item\em Main game loop that handles interrupts and state transitions. \end{DoxyCompactList}\end{DoxyCompactItemize}
+\doxysubsubsection*{Variables}
+\begin{DoxyCompactItemize}
+\item 
+int \mbox{\hyperlink{main_8c_a617a47c70795bcff659815ad0efd2266}{counter}}
+\end{DoxyCompactItemize}
+
+
+\doxysubsection{Function Documentation}
+\Hypertarget{main_8c_ae68fe4ee1253ae82d9f993e8ec18cc0c}\index{main.c@{main.c}!constructor@{constructor}}
+\index{constructor@{constructor}!main.c@{main.c}}
+\doxysubsubsection{\texorpdfstring{constructor()}{constructor()}}
+{\footnotesize\ttfamily \label{main_8c_ae68fe4ee1253ae82d9f993e8ec18cc0c} 
+int constructor (\begin{DoxyParamCaption}\item[{uint8\+\_\+t \texorpdfstring{$\ast$}{*}}]{irq\+\_\+set\+\_\+keyboard}{, }\item[{uint8\+\_\+t \texorpdfstring{$\ast$}{*}}]{irq\+\_\+set\+\_\+timer}{}\end{DoxyParamCaption})}
+
+
+
+Initializes the video mode, frame buffers, and subscribes timer/keyboard interrupts. 
+
+
+\begin{DoxyParams}{Parameters}
+{\em irq\+\_\+set\+\_\+keyboard} & Pointer to store the keyboard IRQ bitmask. \\
+\hline
+{\em irq\+\_\+set\+\_\+timer} & Pointer to store the timer IRQ bitmask. \\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Returns}
+0 on success, non-\/zero on failure. 
+\end{DoxyReturn}
+\Hypertarget{main_8c_a4797939dd22ebc1889f58ea64f5a4eff}\index{main.c@{main.c}!destructor@{destructor}}
+\index{destructor@{destructor}!main.c@{main.c}}
+\doxysubsubsection{\texorpdfstring{destructor()}{destructor()}}
+{\footnotesize\ttfamily \label{main_8c_a4797939dd22ebc1889f58ea64f5a4eff} 
+int destructor (\begin{DoxyParamCaption}{}{}\end{DoxyParamCaption})}
+
+
+
+Cleans up resources, unsubscribes interrupts and exits video mode. 
+
+\begin{DoxyReturn}{Returns}
+0 on success, non-\/zero on failure. 
+\end{DoxyReturn}
+\Hypertarget{main_8c_a414734e82be00a5b530f88c1926d51c2}\index{main.c@{main.c}!handle\_game\_state@{handle\_game\_state}}
+\index{handle\_game\_state@{handle\_game\_state}!main.c@{main.c}}
+\doxysubsubsection{\texorpdfstring{handle\_game\_state()}{handle\_game\_state()}}
+{\footnotesize\ttfamily \label{main_8c_a414734e82be00a5b530f88c1926d51c2} 
+int handle\+\_\+game\+\_\+state (\begin{DoxyParamCaption}\item[{\mbox{\hyperlink{struct_game}{Game}} \texorpdfstring{$\ast$}{*}}]{current\+Game}{, }\item[{\mbox{\hyperlink{game__types_8h_a738419ee04f7ab8147651b3c9cc05bdc}{Main\+Menu\+Option}} \texorpdfstring{$\ast$}{*}}]{selected\+Option\+Main\+Menu}{, }\item[{\mbox{\hyperlink{game__types_8h_a38fb6fe133d5163bbb2c8e039b5ad855}{Game\+Over\+Option}} \texorpdfstring{$\ast$}{*}}]{selected\+Option\+Game\+Over}{, }\item[{\mbox{\hyperlink{game__types_8h_af5115f47dee09c26ffa3256dce1ee038}{Game\+Paused}} \texorpdfstring{$\ast$}{*}}]{selected\+Option\+Paused}{}\end{DoxyParamCaption})}
+
+
+
+Handles logic depending on the current game state. 
+
+
+\begin{DoxyParams}{Parameters}
+{\em current\+Game} & Pointer to the current game instance. \\
+\hline
+{\em selected\+Option\+Main\+Menu} & Currently selected menu option. \\
+\hline
+{\em selected\+Option\+Game\+Over} & Currently selected game over option. \\
+\hline
+{\em selected\+Option\+Paused} & Currently selected pause option. \\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Returns}
+0 on success, non-\/zero on failure. 
+\end{DoxyReturn}
+\Hypertarget{main_8c_a0ddf1224851353fc92bfbff6f499fa97}\index{main.c@{main.c}!main@{main}}
+\index{main@{main}!main.c@{main.c}}
+\doxysubsubsection{\texorpdfstring{main()}{main()}}
+{\footnotesize\ttfamily \label{main_8c_a0ddf1224851353fc92bfbff6f499fa97} 
+int main (\begin{DoxyParamCaption}\item[{int}]{argc}{, }\item[{char \texorpdfstring{$\ast$}{*}}]{argv}{\mbox{[}$\,$\mbox{]}}\end{DoxyParamCaption})}
+
+
+
+Entry point for the game project. 
+
+\Hypertarget{main_8c_a7a72220d8366dd84709e79ce415862e5}\index{main.c@{main.c}!proj\_main\_loop@{proj\_main\_loop}}
+\index{proj\_main\_loop@{proj\_main\_loop}!main.c@{main.c}}
+\doxysubsubsection{\texorpdfstring{proj\_main\_loop()}{proj\_main\_loop()}}
+{\footnotesize\ttfamily \label{main_8c_a7a72220d8366dd84709e79ce415862e5} 
+int proj\+\_\+main\+\_\+loop (\begin{DoxyParamCaption}\item[{int}]{argc}{, }\item[{char \texorpdfstring{$\ast$}{*}}]{argv}{\mbox{[}$\,$\mbox{]}}\end{DoxyParamCaption})}
+
+
+
+Main game loop that handles interrupts and state transitions. 
+
+
+\begin{DoxyParams}{Parameters}
+{\em argc} & Argument count. \\
+\hline
+{\em argv} & Argument vector. \\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Returns}
+0 on success, non-\/zero on failure. 
+\end{DoxyReturn}
+
+
+\doxysubsection{Variable Documentation}
+\Hypertarget{main_8c_a617a47c70795bcff659815ad0efd2266}\index{main.c@{main.c}!counter@{counter}}
+\index{counter@{counter}!main.c@{main.c}}
+\doxysubsubsection{\texorpdfstring{counter}{counter}}
+{\footnotesize\ttfamily \label{main_8c_a617a47c70795bcff659815ad0efd2266} 
+int counter\hspace{0.3cm}{\ttfamily [extern]}}
+

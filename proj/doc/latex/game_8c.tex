@@ -1,0 +1,181 @@
+\doxysection{model/game.c File Reference}
+\hypertarget{game_8c}{}\label{game_8c}\index{model/game.c@{model/game.c}}
+{\ttfamily \#include "{}game.\+h"{}}\newline
+\doxysubsubsection*{Macros}
+\begin{DoxyCompactItemize}
+\item 
+\#define \mbox{\hyperlink{game_8c_a62ecd70800687eb2d625af180c4210d7}{TILE\+\_\+\+SIZE}}~50
+\item 
+\#define \mbox{\hyperlink{game_8c_a2cd109632a6dcccaa80b43561b1ab700}{SCREEN\+\_\+\+WIDTH}}~vbe\+\_\+mode\+\_\+info.\+XResolution
+\item 
+\#define \mbox{\hyperlink{game_8c_a6974d08a74da681b3957b2fead2608b8}{SCREEN\+\_\+\+HEIGHT}}~vbe\+\_\+mode\+\_\+info.\+YResolution
+\end{DoxyCompactItemize}
+\doxysubsubsection*{Functions}
+\begin{DoxyCompactItemize}
+\item 
+int \mbox{\hyperlink{game_8c_a5b0cb2d94b33d732d931843533563a65}{calculate\+\_\+current\+\_\+score}} (int seconds\+\_\+passed)
+\item 
+void \mbox{\hyperlink{game_8c_a6215095a94a314de73c3b9ddf463aa1e}{check\+\_\+game\+\_\+main\+\_\+menu}} (\mbox{\hyperlink{game__types_8h_a738419ee04f7ab8147651b3c9cc05bdc}{Main\+Menu\+Option}} \texorpdfstring{$\ast$}{*}selected\+Option)
+\item 
+void \mbox{\hyperlink{game_8c_adcb7d4bb96ba384e572d604ccf717e31}{check\+\_\+game\+\_\+over}} (\mbox{\hyperlink{game__types_8h_a38fb6fe133d5163bbb2c8e039b5ad855}{Game\+Over\+Option}} \texorpdfstring{$\ast$}{*}selected\+Option)
+\item 
+void \mbox{\hyperlink{game_8c_afcc36db7e8e74e0b44c1c7f12f7d427c}{check\+\_\+game\+\_\+pause}} (\mbox{\hyperlink{game__types_8h_af5115f47dee09c26ffa3256dce1ee038}{Game\+Paused}} \texorpdfstring{$\ast$}{*}selected\+Option)
+\item 
+void \mbox{\hyperlink{game_8c_a1c820bac874bc4d4d6213b5f12b505c5}{check\+\_\+game\+\_\+countdown}} (\mbox{\hyperlink{struct_game}{Game}} \texorpdfstring{$\ast$}{*}game)
+\item 
+int \mbox{\hyperlink{game_8c_ac81cd58abf1bb4b1d0d15e057b98272e}{check\+\_\+game\+\_\+running}} (\mbox{\hyperlink{struct_game}{Game}} \texorpdfstring{$\ast$}{*}current\+Game, int \mbox{\hyperlink{timer_8c_a617a47c70795bcff659815ad0efd2266}{counter}})
+\item 
+void \mbox{\hyperlink{game_8c_a332a262fc7fc2964e9c756253829e4b7}{init\+\_\+game\+\_\+running}} (\mbox{\hyperlink{struct_game}{Game}} \texorpdfstring{$\ast$}{*}g)
+\item 
+bool \mbox{\hyperlink{game_8c_a1412663c714b29c75757279d87be1493}{check\+\_\+collision}} (const \mbox{\hyperlink{struct_snake}{Snake}} \texorpdfstring{$\ast$}{*}snake)
+\item 
+bool \mbox{\hyperlink{game_8c_a828404bb6beeea20979c6bb10c05de6d}{has\+\_\+eaten}} (\mbox{\hyperlink{struct_snake}{Snake}} \texorpdfstring{$\ast$}{*}snake, \mbox{\hyperlink{struct_food}{Food}} \texorpdfstring{$\ast$}{*}food)
+\item 
+void \mbox{\hyperlink{game_8c_a63f186bc6ad1b0fa02504d13822a2f57}{spawn\+\_\+food}} (\mbox{\hyperlink{struct_food}{Food}} \texorpdfstring{$\ast$}{*}food, const \mbox{\hyperlink{struct_snake}{Snake}} \texorpdfstring{$\ast$}{*}snake)
+\item 
+void \mbox{\hyperlink{game_8c_aeed153907225997c4e7f769f3b02bbae}{move\+\_\+snake}} (\mbox{\hyperlink{struct_snake}{Snake}} \texorpdfstring{$\ast$}{*}snake)
+\item 
+int \mbox{\hyperlink{game_8c_a950dd0b1136cb84ebdc3b1b617b3d13a}{update\+\_\+game\+\_\+state\+\_\+running}} (\mbox{\hyperlink{game__types_8h_a224b9163917ac32fc95a60d8c1eec3aa}{Direction}} \texorpdfstring{$\ast$}{*}direction, \mbox{\hyperlink{struct_game}{Game}} \texorpdfstring{$\ast$}{*}current\+Game)
+\item 
+int \mbox{\hyperlink{game_8c_ac3d882be8b2857d8c889a5164d012ef6}{update\+\_\+game\+\_\+state\+\_\+main\+\_\+menu}} (\mbox{\hyperlink{game__types_8h_a738419ee04f7ab8147651b3c9cc05bdc}{Main\+Menu\+Option}} \texorpdfstring{$\ast$}{*}selected\+Option, \mbox{\hyperlink{struct_game}{Game}} \texorpdfstring{$\ast$}{*}current\+Game)
+\item 
+int \mbox{\hyperlink{game_8c_afc0229b914f7e3edd78feb5fd402505a}{update\+\_\+game\+\_\+state\+\_\+game\+\_\+over}} (\mbox{\hyperlink{game__types_8h_a38fb6fe133d5163bbb2c8e039b5ad855}{Game\+Over\+Option}} \texorpdfstring{$\ast$}{*}selected\+Option, \mbox{\hyperlink{struct_game}{Game}} \texorpdfstring{$\ast$}{*}current\+Game)
+\item 
+int \mbox{\hyperlink{game_8c_aa42085843e4ea930ce664fc2322afff7}{update\+\_\+game\+\_\+state\+\_\+paused}} (\mbox{\hyperlink{game__types_8h_af5115f47dee09c26ffa3256dce1ee038}{Game\+Paused}} \texorpdfstring{$\ast$}{*}selected\+Option, \mbox{\hyperlink{struct_game}{Game}} \texorpdfstring{$\ast$}{*}current\+Game)
+\item 
+int \mbox{\hyperlink{game_8c_ae2586166ffcabcd460e31e7e47e1be64}{update\+\_\+game\+\_\+state\+\_\+instructions}} (\mbox{\hyperlink{struct_game}{Game}} \texorpdfstring{$\ast$}{*}game)
+\end{DoxyCompactItemize}
+\doxysubsubsection*{Variables}
+\begin{DoxyCompactItemize}
+\item 
+int \mbox{\hyperlink{game_8c_ad65a5a24bf3f84223c43dc84ba5e07da}{countdown\+\_\+counter}} = 0
+\end{DoxyCompactItemize}
+
+
+\doxysubsection{Macro Definition Documentation}
+\Hypertarget{game_8c_a6974d08a74da681b3957b2fead2608b8}\index{game.c@{game.c}!SCREEN\_HEIGHT@{SCREEN\_HEIGHT}}
+\index{SCREEN\_HEIGHT@{SCREEN\_HEIGHT}!game.c@{game.c}}
+\doxysubsubsection{\texorpdfstring{SCREEN\_HEIGHT}{SCREEN\_HEIGHT}}
+{\footnotesize\ttfamily \label{game_8c_a6974d08a74da681b3957b2fead2608b8} 
+\#define SCREEN\+\_\+\+HEIGHT~vbe\+\_\+mode\+\_\+info.\+YResolution}
+
+\Hypertarget{game_8c_a2cd109632a6dcccaa80b43561b1ab700}\index{game.c@{game.c}!SCREEN\_WIDTH@{SCREEN\_WIDTH}}
+\index{SCREEN\_WIDTH@{SCREEN\_WIDTH}!game.c@{game.c}}
+\doxysubsubsection{\texorpdfstring{SCREEN\_WIDTH}{SCREEN\_WIDTH}}
+{\footnotesize\ttfamily \label{game_8c_a2cd109632a6dcccaa80b43561b1ab700} 
+\#define SCREEN\+\_\+\+WIDTH~vbe\+\_\+mode\+\_\+info.\+XResolution}
+
+\Hypertarget{game_8c_a62ecd70800687eb2d625af180c4210d7}\index{game.c@{game.c}!TILE\_SIZE@{TILE\_SIZE}}
+\index{TILE\_SIZE@{TILE\_SIZE}!game.c@{game.c}}
+\doxysubsubsection{\texorpdfstring{TILE\_SIZE}{TILE\_SIZE}}
+{\footnotesize\ttfamily \label{game_8c_a62ecd70800687eb2d625af180c4210d7} 
+\#define TILE\+\_\+\+SIZE~50}
+
+
+
+\doxysubsection{Function Documentation}
+\Hypertarget{game_8c_a5b0cb2d94b33d732d931843533563a65}\index{game.c@{game.c}!calculate\_current\_score@{calculate\_current\_score}}
+\index{calculate\_current\_score@{calculate\_current\_score}!game.c@{game.c}}
+\doxysubsubsection{\texorpdfstring{calculate\_current\_score()}{calculate\_current\_score()}}
+{\footnotesize\ttfamily \label{game_8c_a5b0cb2d94b33d732d931843533563a65} 
+int calculate\+\_\+current\+\_\+score (\begin{DoxyParamCaption}\item[{int}]{seconds\+\_\+passed}{}\end{DoxyParamCaption})}
+
+\Hypertarget{game_8c_a1412663c714b29c75757279d87be1493}\index{game.c@{game.c}!check\_collision@{check\_collision}}
+\index{check\_collision@{check\_collision}!game.c@{game.c}}
+\doxysubsubsection{\texorpdfstring{check\_collision()}{check\_collision()}}
+{\footnotesize\ttfamily \label{game_8c_a1412663c714b29c75757279d87be1493} 
+bool check\+\_\+collision (\begin{DoxyParamCaption}\item[{const \mbox{\hyperlink{struct_snake}{Snake}} \texorpdfstring{$\ast$}{*}}]{snake}{}\end{DoxyParamCaption})}
+
+\Hypertarget{game_8c_a1c820bac874bc4d4d6213b5f12b505c5}\index{game.c@{game.c}!check\_game\_countdown@{check\_game\_countdown}}
+\index{check\_game\_countdown@{check\_game\_countdown}!game.c@{game.c}}
+\doxysubsubsection{\texorpdfstring{check\_game\_countdown()}{check\_game\_countdown()}}
+{\footnotesize\ttfamily \label{game_8c_a1c820bac874bc4d4d6213b5f12b505c5} 
+void check\+\_\+game\+\_\+countdown (\begin{DoxyParamCaption}\item[{\mbox{\hyperlink{struct_game}{Game}} \texorpdfstring{$\ast$}{*}}]{game}{}\end{DoxyParamCaption})}
+
+\Hypertarget{game_8c_a6215095a94a314de73c3b9ddf463aa1e}\index{game.c@{game.c}!check\_game\_main\_menu@{check\_game\_main\_menu}}
+\index{check\_game\_main\_menu@{check\_game\_main\_menu}!game.c@{game.c}}
+\doxysubsubsection{\texorpdfstring{check\_game\_main\_menu()}{check\_game\_main\_menu()}}
+{\footnotesize\ttfamily \label{game_8c_a6215095a94a314de73c3b9ddf463aa1e} 
+void check\+\_\+game\+\_\+main\+\_\+menu (\begin{DoxyParamCaption}\item[{\mbox{\hyperlink{game__types_8h_a738419ee04f7ab8147651b3c9cc05bdc}{Main\+Menu\+Option}} \texorpdfstring{$\ast$}{*}}]{selected\+Option}{}\end{DoxyParamCaption})}
+
+\Hypertarget{game_8c_adcb7d4bb96ba384e572d604ccf717e31}\index{game.c@{game.c}!check\_game\_over@{check\_game\_over}}
+\index{check\_game\_over@{check\_game\_over}!game.c@{game.c}}
+\doxysubsubsection{\texorpdfstring{check\_game\_over()}{check\_game\_over()}}
+{\footnotesize\ttfamily \label{game_8c_adcb7d4bb96ba384e572d604ccf717e31} 
+void check\+\_\+game\+\_\+over (\begin{DoxyParamCaption}\item[{\mbox{\hyperlink{game__types_8h_a38fb6fe133d5163bbb2c8e039b5ad855}{Game\+Over\+Option}} \texorpdfstring{$\ast$}{*}}]{selected\+Option}{}\end{DoxyParamCaption})}
+
+\Hypertarget{game_8c_afcc36db7e8e74e0b44c1c7f12f7d427c}\index{game.c@{game.c}!check\_game\_pause@{check\_game\_pause}}
+\index{check\_game\_pause@{check\_game\_pause}!game.c@{game.c}}
+\doxysubsubsection{\texorpdfstring{check\_game\_pause()}{check\_game\_pause()}}
+{\footnotesize\ttfamily \label{game_8c_afcc36db7e8e74e0b44c1c7f12f7d427c} 
+void check\+\_\+game\+\_\+pause (\begin{DoxyParamCaption}\item[{\mbox{\hyperlink{game__types_8h_af5115f47dee09c26ffa3256dce1ee038}{Game\+Paused}} \texorpdfstring{$\ast$}{*}}]{selected\+Option}{}\end{DoxyParamCaption})}
+
+\Hypertarget{game_8c_ac81cd58abf1bb4b1d0d15e057b98272e}\index{game.c@{game.c}!check\_game\_running@{check\_game\_running}}
+\index{check\_game\_running@{check\_game\_running}!game.c@{game.c}}
+\doxysubsubsection{\texorpdfstring{check\_game\_running()}{check\_game\_running()}}
+{\footnotesize\ttfamily \label{game_8c_ac81cd58abf1bb4b1d0d15e057b98272e} 
+int check\+\_\+game\+\_\+running (\begin{DoxyParamCaption}\item[{\mbox{\hyperlink{struct_game}{Game}} \texorpdfstring{$\ast$}{*}}]{current\+Game}{, }\item[{int}]{counter}{}\end{DoxyParamCaption})}
+
+\Hypertarget{game_8c_a828404bb6beeea20979c6bb10c05de6d}\index{game.c@{game.c}!has\_eaten@{has\_eaten}}
+\index{has\_eaten@{has\_eaten}!game.c@{game.c}}
+\doxysubsubsection{\texorpdfstring{has\_eaten()}{has\_eaten()}}
+{\footnotesize\ttfamily \label{game_8c_a828404bb6beeea20979c6bb10c05de6d} 
+bool has\+\_\+eaten (\begin{DoxyParamCaption}\item[{\mbox{\hyperlink{struct_snake}{Snake}} \texorpdfstring{$\ast$}{*}}]{snake}{, }\item[{\mbox{\hyperlink{struct_food}{Food}} \texorpdfstring{$\ast$}{*}}]{food}{}\end{DoxyParamCaption})}
+
+\Hypertarget{game_8c_a332a262fc7fc2964e9c756253829e4b7}\index{game.c@{game.c}!init\_game\_running@{init\_game\_running}}
+\index{init\_game\_running@{init\_game\_running}!game.c@{game.c}}
+\doxysubsubsection{\texorpdfstring{init\_game\_running()}{init\_game\_running()}}
+{\footnotesize\ttfamily \label{game_8c_a332a262fc7fc2964e9c756253829e4b7} 
+void init\+\_\+game\+\_\+running (\begin{DoxyParamCaption}\item[{\mbox{\hyperlink{struct_game}{Game}} \texorpdfstring{$\ast$}{*}}]{g}{}\end{DoxyParamCaption})}
+
+\Hypertarget{game_8c_aeed153907225997c4e7f769f3b02bbae}\index{game.c@{game.c}!move\_snake@{move\_snake}}
+\index{move\_snake@{move\_snake}!game.c@{game.c}}
+\doxysubsubsection{\texorpdfstring{move\_snake()}{move\_snake()}}
+{\footnotesize\ttfamily \label{game_8c_aeed153907225997c4e7f769f3b02bbae} 
+void move\+\_\+snake (\begin{DoxyParamCaption}\item[{\mbox{\hyperlink{struct_snake}{Snake}} \texorpdfstring{$\ast$}{*}}]{snake}{}\end{DoxyParamCaption})}
+
+\Hypertarget{game_8c_a63f186bc6ad1b0fa02504d13822a2f57}\index{game.c@{game.c}!spawn\_food@{spawn\_food}}
+\index{spawn\_food@{spawn\_food}!game.c@{game.c}}
+\doxysubsubsection{\texorpdfstring{spawn\_food()}{spawn\_food()}}
+{\footnotesize\ttfamily \label{game_8c_a63f186bc6ad1b0fa02504d13822a2f57} 
+void spawn\+\_\+food (\begin{DoxyParamCaption}\item[{\mbox{\hyperlink{struct_food}{Food}} \texorpdfstring{$\ast$}{*}}]{food}{, }\item[{const \mbox{\hyperlink{struct_snake}{Snake}} \texorpdfstring{$\ast$}{*}}]{snake}{}\end{DoxyParamCaption})}
+
+\Hypertarget{game_8c_afc0229b914f7e3edd78feb5fd402505a}\index{game.c@{game.c}!update\_game\_state\_game\_over@{update\_game\_state\_game\_over}}
+\index{update\_game\_state\_game\_over@{update\_game\_state\_game\_over}!game.c@{game.c}}
+\doxysubsubsection{\texorpdfstring{update\_game\_state\_game\_over()}{update\_game\_state\_game\_over()}}
+{\footnotesize\ttfamily \label{game_8c_afc0229b914f7e3edd78feb5fd402505a} 
+int update\+\_\+game\+\_\+state\+\_\+game\+\_\+over (\begin{DoxyParamCaption}\item[{\mbox{\hyperlink{game__types_8h_a38fb6fe133d5163bbb2c8e039b5ad855}{Game\+Over\+Option}} \texorpdfstring{$\ast$}{*}}]{selected\+Option}{, }\item[{\mbox{\hyperlink{struct_game}{Game}} \texorpdfstring{$\ast$}{*}}]{current\+Game}{}\end{DoxyParamCaption})}
+
+\Hypertarget{game_8c_ae2586166ffcabcd460e31e7e47e1be64}\index{game.c@{game.c}!update\_game\_state\_instructions@{update\_game\_state\_instructions}}
+\index{update\_game\_state\_instructions@{update\_game\_state\_instructions}!game.c@{game.c}}
+\doxysubsubsection{\texorpdfstring{update\_game\_state\_instructions()}{update\_game\_state\_instructions()}}
+{\footnotesize\ttfamily \label{game_8c_ae2586166ffcabcd460e31e7e47e1be64} 
+int update\+\_\+game\+\_\+state\+\_\+instructions (\begin{DoxyParamCaption}\item[{\mbox{\hyperlink{struct_game}{Game}} \texorpdfstring{$\ast$}{*}}]{game}{}\end{DoxyParamCaption})}
+
+\Hypertarget{game_8c_ac3d882be8b2857d8c889a5164d012ef6}\index{game.c@{game.c}!update\_game\_state\_main\_menu@{update\_game\_state\_main\_menu}}
+\index{update\_game\_state\_main\_menu@{update\_game\_state\_main\_menu}!game.c@{game.c}}
+\doxysubsubsection{\texorpdfstring{update\_game\_state\_main\_menu()}{update\_game\_state\_main\_menu()}}
+{\footnotesize\ttfamily \label{game_8c_ac3d882be8b2857d8c889a5164d012ef6} 
+int update\+\_\+game\+\_\+state\+\_\+main\+\_\+menu (\begin{DoxyParamCaption}\item[{\mbox{\hyperlink{game__types_8h_a738419ee04f7ab8147651b3c9cc05bdc}{Main\+Menu\+Option}} \texorpdfstring{$\ast$}{*}}]{selected\+Option}{, }\item[{\mbox{\hyperlink{struct_game}{Game}} \texorpdfstring{$\ast$}{*}}]{current\+Game}{}\end{DoxyParamCaption})}
+
+\Hypertarget{game_8c_aa42085843e4ea930ce664fc2322afff7}\index{game.c@{game.c}!update\_game\_state\_paused@{update\_game\_state\_paused}}
+\index{update\_game\_state\_paused@{update\_game\_state\_paused}!game.c@{game.c}}
+\doxysubsubsection{\texorpdfstring{update\_game\_state\_paused()}{update\_game\_state\_paused()}}
+{\footnotesize\ttfamily \label{game_8c_aa42085843e4ea930ce664fc2322afff7} 
+int update\+\_\+game\+\_\+state\+\_\+paused (\begin{DoxyParamCaption}\item[{\mbox{\hyperlink{game__types_8h_af5115f47dee09c26ffa3256dce1ee038}{Game\+Paused}} \texorpdfstring{$\ast$}{*}}]{selected\+Option}{, }\item[{\mbox{\hyperlink{struct_game}{Game}} \texorpdfstring{$\ast$}{*}}]{current\+Game}{}\end{DoxyParamCaption})}
+
+\Hypertarget{game_8c_a950dd0b1136cb84ebdc3b1b617b3d13a}\index{game.c@{game.c}!update\_game\_state\_running@{update\_game\_state\_running}}
+\index{update\_game\_state\_running@{update\_game\_state\_running}!game.c@{game.c}}
+\doxysubsubsection{\texorpdfstring{update\_game\_state\_running()}{update\_game\_state\_running()}}
+{\footnotesize\ttfamily \label{game_8c_a950dd0b1136cb84ebdc3b1b617b3d13a} 
+int update\+\_\+game\+\_\+state\+\_\+running (\begin{DoxyParamCaption}\item[{\mbox{\hyperlink{game__types_8h_a224b9163917ac32fc95a60d8c1eec3aa}{Direction}} \texorpdfstring{$\ast$}{*}}]{direction}{, }\item[{\mbox{\hyperlink{struct_game}{Game}} \texorpdfstring{$\ast$}{*}}]{current\+Game}{}\end{DoxyParamCaption})}
+
+
+
+\doxysubsection{Variable Documentation}
+\Hypertarget{game_8c_ad65a5a24bf3f84223c43dc84ba5e07da}\index{game.c@{game.c}!countdown\_counter@{countdown\_counter}}
+\index{countdown\_counter@{countdown\_counter}!game.c@{game.c}}
+\doxysubsubsection{\texorpdfstring{countdown\_counter}{countdown\_counter}}
+{\footnotesize\ttfamily \label{game_8c_ad65a5a24bf3f84223c43dc84ba5e07da} 
+int countdown\+\_\+counter = 0}
+

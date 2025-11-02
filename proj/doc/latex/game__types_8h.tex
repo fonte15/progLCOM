@@ -1,0 +1,221 @@
+\doxysection{model/game\+\_\+types.h File Reference}
+\hypertarget{game__types_8h}{}\label{game__types_8h}\index{model/game\_types.h@{model/game\_types.h}}
+
+
+Data structures and enumerations used in the \doxylink{struct_snake}{Snake} game.  
+
+
+{\ttfamily \#include $<$stdint.\+h$>$}\newline
+{\ttfamily \#include $<$stdbool.\+h$>$}\newline
+\doxysubsubsection*{Data Structures}
+\begin{DoxyCompactItemize}
+\item 
+struct \mbox{\hyperlink{struct_position}{Position}}
+\begin{DoxyCompactList}\small\item\em Coordinate position on the screen. \end{DoxyCompactList}\item 
+struct \mbox{\hyperlink{struct_snake}{Snake}}
+\begin{DoxyCompactList}\small\item\em \doxylink{struct_snake}{Snake} data. \end{DoxyCompactList}\item 
+struct \mbox{\hyperlink{struct_food}{Food}}
+\begin{DoxyCompactList}\small\item\em \doxylink{struct_food}{Food} data. \end{DoxyCompactList}\item 
+struct \mbox{\hyperlink{struct_game}{Game}}
+\begin{DoxyCompactList}\small\item\em Complete game state structure. \end{DoxyCompactList}\end{DoxyCompactItemize}
+\doxysubsubsection*{Macros}
+\begin{DoxyCompactItemize}
+\item 
+\#define \mbox{\hyperlink{game__types_8h_a3b57363c10b62b64db916289b0437cfb}{MAX\+\_\+\+SNAKE\+\_\+\+LENGTH}}~30
+\begin{DoxyCompactList}\small\item\em Maximum length of the snake. \end{DoxyCompactList}\end{DoxyCompactItemize}
+\doxysubsubsection*{Enumerations}
+\begin{DoxyCompactItemize}
+\item 
+enum \mbox{\hyperlink{game__types_8h_a224b9163917ac32fc95a60d8c1eec3aa}{Direction}} \{ \mbox{\hyperlink{game__types_8h_a224b9163917ac32fc95a60d8c1eec3aaaba595d8bca8bc5e67c37c0a9d89becfa}{UP}}
+, \mbox{\hyperlink{game__types_8h_a224b9163917ac32fc95a60d8c1eec3aaa9b0b4a95b99523966e0e34ffdadac9da}{DOWN}}
+, \mbox{\hyperlink{game__types_8h_a224b9163917ac32fc95a60d8c1eec3aaadb45120aafd37a973140edee24708065}{LEFT}}
+, \mbox{\hyperlink{game__types_8h_a224b9163917ac32fc95a60d8c1eec3aaaec8379af7490bb9eaaf579cf17876f38}{RIGHT}}
+ \}
+\begin{DoxyCompactList}\small\item\em Possible movement directions for the snake. \end{DoxyCompactList}\item 
+enum \mbox{\hyperlink{game__types_8h_a7899b65f1ea0f655e4bbf8d2a5714285}{Game\+State}} \{ \newline
+\mbox{\hyperlink{game__types_8h_a7899b65f1ea0f655e4bbf8d2a5714285ac22743f1fc74de09544ecc9bab74a17b}{MAIN\+\_\+\+MENU}}
+, \mbox{\hyperlink{game__types_8h_a7899b65f1ea0f655e4bbf8d2a5714285a1061be6c3fb88d32829cba6f6b2be304}{RUNNING}}
+, \mbox{\hyperlink{game__types_8h_a7899b65f1ea0f655e4bbf8d2a5714285ad4bb05915de3c370d3a33d4f51389655}{PAUSED}}
+, \mbox{\hyperlink{game__types_8h_a7899b65f1ea0f655e4bbf8d2a5714285aad9dee005a3d0f9137b2ac1e0869f89b}{TIMEOUT}}
+, \newline
+\mbox{\hyperlink{game__types_8h_a7899b65f1ea0f655e4bbf8d2a5714285ae9a77a3a0c4ea729fc925efee9dae390}{INSTRUCTIONS\+\_\+\+SCREEN}}
+, \mbox{\hyperlink{game__types_8h_a7899b65f1ea0f655e4bbf8d2a5714285a871723195985a4ae22d7e10d99bf8a00}{GAME\+\_\+\+OVER}}
+, \mbox{\hyperlink{game__types_8h_a7899b65f1ea0f655e4bbf8d2a5714285a7690b021f467450541d8d89123429d40}{SHUTDOWN}}
+ \}
+\begin{DoxyCompactList}\small\item\em \doxylink{struct_game}{Game} state options. \end{DoxyCompactList}\item 
+enum \mbox{\hyperlink{game__types_8h_a738419ee04f7ab8147651b3c9cc05bdc}{Main\+Menu\+Option}} \{ \mbox{\hyperlink{game__types_8h_a738419ee04f7ab8147651b3c9cc05bdcaccab244294e0e1bcded736405b2db375}{START\+\_\+\+GAME}}
+, \mbox{\hyperlink{game__types_8h_a738419ee04f7ab8147651b3c9cc05bdca2a3b2d79801adcf99fc1d4565dc6f825}{INSTRUCTIONS}}
+, \mbox{\hyperlink{game__types_8h_a738419ee04f7ab8147651b3c9cc05bdca7a10b5d68d31711288e1fe0fa17dbf4f}{EXIT}}
+ \}
+\begin{DoxyCompactList}\small\item\em Options available in the main menu. \end{DoxyCompactList}\item 
+enum \mbox{\hyperlink{game__types_8h_a38fb6fe133d5163bbb2c8e039b5ad855}{Game\+Over\+Option}} \{ \mbox{\hyperlink{game__types_8h_a38fb6fe133d5163bbb2c8e039b5ad855ae55bc37ef3791f12390d9041a91634c5}{RESTART\+\_\+\+GAME}}
+, \mbox{\hyperlink{game__types_8h_a38fb6fe133d5163bbb2c8e039b5ad855aec0bd62726fac2fa94ec751530e0c413}{MAIN\+\_\+\+MENU\+\_\+\+SELECTED}}
+, \mbox{\hyperlink{game__types_8h_a38fb6fe133d5163bbb2c8e039b5ad855a4bf4cbde18067e0600c7c8a7a30ba316}{EXIT\+\_\+\+GAME}}
+ \}
+\begin{DoxyCompactList}\small\item\em Options available in the game over menu. \end{DoxyCompactList}\item 
+enum \mbox{\hyperlink{game__types_8h_af5115f47dee09c26ffa3256dce1ee038}{Game\+Paused}} \{ \mbox{\hyperlink{game__types_8h_af5115f47dee09c26ffa3256dce1ee038a683f041c352085d1a5b8af7b28c73cee}{CONTINUE\+\_\+\+GAME}}
+, \mbox{\hyperlink{game__types_8h_af5115f47dee09c26ffa3256dce1ee038a00e655ffe6a52403e556b11b2d104f37}{RESTART\+\_\+\+GAME\+\_\+\+FROM\+\_\+\+PAUSE}}
+, \mbox{\hyperlink{game__types_8h_af5115f47dee09c26ffa3256dce1ee038aa2f89e0209c22d2fd7add2cd40ae5d01}{EXIT\+\_\+\+TO\+\_\+\+MAIN\+\_\+\+MENU}}
+ \}
+\begin{DoxyCompactList}\small\item\em Options available in the pause menu. \end{DoxyCompactList}\end{DoxyCompactItemize}
+
+
+\doxysubsection{Detailed Description}
+Data structures and enumerations used in the \doxylink{struct_snake}{Snake} game. 
+
+
+
+\doxysubsection{Macro Definition Documentation}
+\Hypertarget{game__types_8h_a3b57363c10b62b64db916289b0437cfb}\index{game\_types.h@{game\_types.h}!MAX\_SNAKE\_LENGTH@{MAX\_SNAKE\_LENGTH}}
+\index{MAX\_SNAKE\_LENGTH@{MAX\_SNAKE\_LENGTH}!game\_types.h@{game\_types.h}}
+\doxysubsubsection{\texorpdfstring{MAX\_SNAKE\_LENGTH}{MAX\_SNAKE\_LENGTH}}
+{\footnotesize\ttfamily \label{game__types_8h_a3b57363c10b62b64db916289b0437cfb} 
+\#define MAX\+\_\+\+SNAKE\+\_\+\+LENGTH~30}
+
+
+
+Maximum length of the snake. 
+
+
+
+\doxysubsection{Enumeration Type Documentation}
+\Hypertarget{game__types_8h_a224b9163917ac32fc95a60d8c1eec3aa}\index{game\_types.h@{game\_types.h}!Direction@{Direction}}
+\index{Direction@{Direction}!game\_types.h@{game\_types.h}}
+\doxysubsubsection{\texorpdfstring{Direction}{Direction}}
+{\footnotesize\ttfamily \label{game__types_8h_a224b9163917ac32fc95a60d8c1eec3aa} 
+enum \mbox{\hyperlink{game__types_8h_a224b9163917ac32fc95a60d8c1eec3aa}{Direction}}}
+
+
+
+Possible movement directions for the snake. 
+
+\begin{DoxyEnumFields}[2]{Enumerator}
+\raisebox{\heightof{T}}[0pt][0pt]{\index{UP@{UP}!game\_types.h@{game\_types.h}}\index{game\_types.h@{game\_types.h}!UP@{UP}}}\Hypertarget{game__types_8h_a224b9163917ac32fc95a60d8c1eec3aaaba595d8bca8bc5e67c37c0a9d89becfa}\label{game__types_8h_a224b9163917ac32fc95a60d8c1eec3aaaba595d8bca8bc5e67c37c0a9d89becfa} 
+UP&Move up. \\
+\hline
+
+\raisebox{\heightof{T}}[0pt][0pt]{\index{DOWN@{DOWN}!game\_types.h@{game\_types.h}}\index{game\_types.h@{game\_types.h}!DOWN@{DOWN}}}\Hypertarget{game__types_8h_a224b9163917ac32fc95a60d8c1eec3aaa9b0b4a95b99523966e0e34ffdadac9da}\label{game__types_8h_a224b9163917ac32fc95a60d8c1eec3aaa9b0b4a95b99523966e0e34ffdadac9da} 
+DOWN&Move down. \\
+\hline
+
+\raisebox{\heightof{T}}[0pt][0pt]{\index{LEFT@{LEFT}!game\_types.h@{game\_types.h}}\index{game\_types.h@{game\_types.h}!LEFT@{LEFT}}}\Hypertarget{game__types_8h_a224b9163917ac32fc95a60d8c1eec3aaadb45120aafd37a973140edee24708065}\label{game__types_8h_a224b9163917ac32fc95a60d8c1eec3aaadb45120aafd37a973140edee24708065} 
+LEFT&Move left. \\
+\hline
+
+\raisebox{\heightof{T}}[0pt][0pt]{\index{RIGHT@{RIGHT}!game\_types.h@{game\_types.h}}\index{game\_types.h@{game\_types.h}!RIGHT@{RIGHT}}}\Hypertarget{game__types_8h_a224b9163917ac32fc95a60d8c1eec3aaaec8379af7490bb9eaaf579cf17876f38}\label{game__types_8h_a224b9163917ac32fc95a60d8c1eec3aaaec8379af7490bb9eaaf579cf17876f38} 
+RIGHT&Move right. \\
+\hline
+
+\end{DoxyEnumFields}
+\Hypertarget{game__types_8h_a38fb6fe133d5163bbb2c8e039b5ad855}\index{game\_types.h@{game\_types.h}!GameOverOption@{GameOverOption}}
+\index{GameOverOption@{GameOverOption}!game\_types.h@{game\_types.h}}
+\doxysubsubsection{\texorpdfstring{GameOverOption}{GameOverOption}}
+{\footnotesize\ttfamily \label{game__types_8h_a38fb6fe133d5163bbb2c8e039b5ad855} 
+enum \mbox{\hyperlink{game__types_8h_a38fb6fe133d5163bbb2c8e039b5ad855}{Game\+Over\+Option}}}
+
+
+
+Options available in the game over menu. 
+
+\begin{DoxyEnumFields}[2]{Enumerator}
+\raisebox{\heightof{T}}[0pt][0pt]{\index{RESTART\_GAME@{RESTART\_GAME}!game\_types.h@{game\_types.h}}\index{game\_types.h@{game\_types.h}!RESTART\_GAME@{RESTART\_GAME}}}\Hypertarget{game__types_8h_a38fb6fe133d5163bbb2c8e039b5ad855ae55bc37ef3791f12390d9041a91634c5}\label{game__types_8h_a38fb6fe133d5163bbb2c8e039b5ad855ae55bc37ef3791f12390d9041a91634c5} 
+RESTART\+\_\+\+GAME&Restart the game. \\
+\hline
+
+\raisebox{\heightof{T}}[0pt][0pt]{\index{MAIN\_MENU\_SELECTED@{MAIN\_MENU\_SELECTED}!game\_types.h@{game\_types.h}}\index{game\_types.h@{game\_types.h}!MAIN\_MENU\_SELECTED@{MAIN\_MENU\_SELECTED}}}\Hypertarget{game__types_8h_a38fb6fe133d5163bbb2c8e039b5ad855aec0bd62726fac2fa94ec751530e0c413}\label{game__types_8h_a38fb6fe133d5163bbb2c8e039b5ad855aec0bd62726fac2fa94ec751530e0c413} 
+MAIN\+\_\+\+MENU\+\_\+\+SELECTED&Return to main menu. \\
+\hline
+
+\raisebox{\heightof{T}}[0pt][0pt]{\index{EXIT\_GAME@{EXIT\_GAME}!game\_types.h@{game\_types.h}}\index{game\_types.h@{game\_types.h}!EXIT\_GAME@{EXIT\_GAME}}}\Hypertarget{game__types_8h_a38fb6fe133d5163bbb2c8e039b5ad855a4bf4cbde18067e0600c7c8a7a30ba316}\label{game__types_8h_a38fb6fe133d5163bbb2c8e039b5ad855a4bf4cbde18067e0600c7c8a7a30ba316} 
+EXIT\+\_\+\+GAME&Exit the game. \\
+\hline
+
+\end{DoxyEnumFields}
+\Hypertarget{game__types_8h_af5115f47dee09c26ffa3256dce1ee038}\index{game\_types.h@{game\_types.h}!GamePaused@{GamePaused}}
+\index{GamePaused@{GamePaused}!game\_types.h@{game\_types.h}}
+\doxysubsubsection{\texorpdfstring{GamePaused}{GamePaused}}
+{\footnotesize\ttfamily \label{game__types_8h_af5115f47dee09c26ffa3256dce1ee038} 
+enum \mbox{\hyperlink{game__types_8h_af5115f47dee09c26ffa3256dce1ee038}{Game\+Paused}}}
+
+
+
+Options available in the pause menu. 
+
+\begin{DoxyEnumFields}[2]{Enumerator}
+\raisebox{\heightof{T}}[0pt][0pt]{\index{CONTINUE\_GAME@{CONTINUE\_GAME}!game\_types.h@{game\_types.h}}\index{game\_types.h@{game\_types.h}!CONTINUE\_GAME@{CONTINUE\_GAME}}}\Hypertarget{game__types_8h_af5115f47dee09c26ffa3256dce1ee038a683f041c352085d1a5b8af7b28c73cee}\label{game__types_8h_af5115f47dee09c26ffa3256dce1ee038a683f041c352085d1a5b8af7b28c73cee} 
+CONTINUE\+\_\+\+GAME&Continue the current game. \\
+\hline
+
+\raisebox{\heightof{T}}[0pt][0pt]{\index{RESTART\_GAME\_FROM\_PAUSE@{RESTART\_GAME\_FROM\_PAUSE}!game\_types.h@{game\_types.h}}\index{game\_types.h@{game\_types.h}!RESTART\_GAME\_FROM\_PAUSE@{RESTART\_GAME\_FROM\_PAUSE}}}\Hypertarget{game__types_8h_af5115f47dee09c26ffa3256dce1ee038a00e655ffe6a52403e556b11b2d104f37}\label{game__types_8h_af5115f47dee09c26ffa3256dce1ee038a00e655ffe6a52403e556b11b2d104f37} 
+RESTART\+\_\+\+GAME\+\_\+\+FROM\+\_\+\+PAUSE&Restart the game from pause. \\
+\hline
+
+\raisebox{\heightof{T}}[0pt][0pt]{\index{EXIT\_TO\_MAIN\_MENU@{EXIT\_TO\_MAIN\_MENU}!game\_types.h@{game\_types.h}}\index{game\_types.h@{game\_types.h}!EXIT\_TO\_MAIN\_MENU@{EXIT\_TO\_MAIN\_MENU}}}\Hypertarget{game__types_8h_af5115f47dee09c26ffa3256dce1ee038aa2f89e0209c22d2fd7add2cd40ae5d01}\label{game__types_8h_af5115f47dee09c26ffa3256dce1ee038aa2f89e0209c22d2fd7add2cd40ae5d01} 
+EXIT\+\_\+\+TO\+\_\+\+MAIN\+\_\+\+MENU&Return to main menu from pause. \\
+\hline
+
+\end{DoxyEnumFields}
+\Hypertarget{game__types_8h_a7899b65f1ea0f655e4bbf8d2a5714285}\index{game\_types.h@{game\_types.h}!GameState@{GameState}}
+\index{GameState@{GameState}!game\_types.h@{game\_types.h}}
+\doxysubsubsection{\texorpdfstring{GameState}{GameState}}
+{\footnotesize\ttfamily \label{game__types_8h_a7899b65f1ea0f655e4bbf8d2a5714285} 
+enum \mbox{\hyperlink{game__types_8h_a7899b65f1ea0f655e4bbf8d2a5714285}{Game\+State}}}
+
+
+
+\doxylink{struct_game}{Game} state options. 
+
+\begin{DoxyEnumFields}[2]{Enumerator}
+\raisebox{\heightof{T}}[0pt][0pt]{\index{MAIN\_MENU@{MAIN\_MENU}!game\_types.h@{game\_types.h}}\index{game\_types.h@{game\_types.h}!MAIN\_MENU@{MAIN\_MENU}}}\Hypertarget{game__types_8h_a7899b65f1ea0f655e4bbf8d2a5714285ac22743f1fc74de09544ecc9bab74a17b}\label{game__types_8h_a7899b65f1ea0f655e4bbf8d2a5714285ac22743f1fc74de09544ecc9bab74a17b} 
+MAIN\+\_\+\+MENU&Main menu screen. \\
+\hline
+
+\raisebox{\heightof{T}}[0pt][0pt]{\index{RUNNING@{RUNNING}!game\_types.h@{game\_types.h}}\index{game\_types.h@{game\_types.h}!RUNNING@{RUNNING}}}\Hypertarget{game__types_8h_a7899b65f1ea0f655e4bbf8d2a5714285a1061be6c3fb88d32829cba6f6b2be304}\label{game__types_8h_a7899b65f1ea0f655e4bbf8d2a5714285a1061be6c3fb88d32829cba6f6b2be304} 
+RUNNING&\doxylink{struct_game}{Game} is running. \\
+\hline
+
+\raisebox{\heightof{T}}[0pt][0pt]{\index{PAUSED@{PAUSED}!game\_types.h@{game\_types.h}}\index{game\_types.h@{game\_types.h}!PAUSED@{PAUSED}}}\Hypertarget{game__types_8h_a7899b65f1ea0f655e4bbf8d2a5714285ad4bb05915de3c370d3a33d4f51389655}\label{game__types_8h_a7899b65f1ea0f655e4bbf8d2a5714285ad4bb05915de3c370d3a33d4f51389655} 
+PAUSED&\doxylink{struct_game}{Game} is paused. \\
+\hline
+
+\raisebox{\heightof{T}}[0pt][0pt]{\index{TIMEOUT@{TIMEOUT}!game\_types.h@{game\_types.h}}\index{game\_types.h@{game\_types.h}!TIMEOUT@{TIMEOUT}}}\Hypertarget{game__types_8h_a7899b65f1ea0f655e4bbf8d2a5714285aad9dee005a3d0f9137b2ac1e0869f89b}\label{game__types_8h_a7899b65f1ea0f655e4bbf8d2a5714285aad9dee005a3d0f9137b2ac1e0869f89b} 
+TIMEOUT&Timeout before resuming the game. \\
+\hline
+
+\raisebox{\heightof{T}}[0pt][0pt]{\index{INSTRUCTIONS\_SCREEN@{INSTRUCTIONS\_SCREEN}!game\_types.h@{game\_types.h}}\index{game\_types.h@{game\_types.h}!INSTRUCTIONS\_SCREEN@{INSTRUCTIONS\_SCREEN}}}\Hypertarget{game__types_8h_a7899b65f1ea0f655e4bbf8d2a5714285ae9a77a3a0c4ea729fc925efee9dae390}\label{game__types_8h_a7899b65f1ea0f655e4bbf8d2a5714285ae9a77a3a0c4ea729fc925efee9dae390} 
+INSTRUCTIONS\+\_\+\+SCREEN&Instructions screen. \\
+\hline
+
+\raisebox{\heightof{T}}[0pt][0pt]{\index{GAME\_OVER@{GAME\_OVER}!game\_types.h@{game\_types.h}}\index{game\_types.h@{game\_types.h}!GAME\_OVER@{GAME\_OVER}}}\Hypertarget{game__types_8h_a7899b65f1ea0f655e4bbf8d2a5714285a871723195985a4ae22d7e10d99bf8a00}\label{game__types_8h_a7899b65f1ea0f655e4bbf8d2a5714285a871723195985a4ae22d7e10d99bf8a00} 
+GAME\+\_\+\+OVER&\doxylink{struct_game}{Game} over screen. \\
+\hline
+
+\raisebox{\heightof{T}}[0pt][0pt]{\index{SHUTDOWN@{SHUTDOWN}!game\_types.h@{game\_types.h}}\index{game\_types.h@{game\_types.h}!SHUTDOWN@{SHUTDOWN}}}\Hypertarget{game__types_8h_a7899b65f1ea0f655e4bbf8d2a5714285a7690b021f467450541d8d89123429d40}\label{game__types_8h_a7899b65f1ea0f655e4bbf8d2a5714285a7690b021f467450541d8d89123429d40} 
+SHUTDOWN&Exit game. \\
+\hline
+
+\end{DoxyEnumFields}
+\Hypertarget{game__types_8h_a738419ee04f7ab8147651b3c9cc05bdc}\index{game\_types.h@{game\_types.h}!MainMenuOption@{MainMenuOption}}
+\index{MainMenuOption@{MainMenuOption}!game\_types.h@{game\_types.h}}
+\doxysubsubsection{\texorpdfstring{MainMenuOption}{MainMenuOption}}
+{\footnotesize\ttfamily \label{game__types_8h_a738419ee04f7ab8147651b3c9cc05bdc} 
+enum \mbox{\hyperlink{game__types_8h_a738419ee04f7ab8147651b3c9cc05bdc}{Main\+Menu\+Option}}}
+
+
+
+Options available in the main menu. 
+
+\begin{DoxyEnumFields}[2]{Enumerator}
+\raisebox{\heightof{T}}[0pt][0pt]{\index{START\_GAME@{START\_GAME}!game\_types.h@{game\_types.h}}\index{game\_types.h@{game\_types.h}!START\_GAME@{START\_GAME}}}\Hypertarget{game__types_8h_a738419ee04f7ab8147651b3c9cc05bdcaccab244294e0e1bcded736405b2db375}\label{game__types_8h_a738419ee04f7ab8147651b3c9cc05bdcaccab244294e0e1bcded736405b2db375} 
+START\+\_\+\+GAME&Start the game. \\
+\hline
+
+\raisebox{\heightof{T}}[0pt][0pt]{\index{INSTRUCTIONS@{INSTRUCTIONS}!game\_types.h@{game\_types.h}}\index{game\_types.h@{game\_types.h}!INSTRUCTIONS@{INSTRUCTIONS}}}\Hypertarget{game__types_8h_a738419ee04f7ab8147651b3c9cc05bdca2a3b2d79801adcf99fc1d4565dc6f825}\label{game__types_8h_a738419ee04f7ab8147651b3c9cc05bdca2a3b2d79801adcf99fc1d4565dc6f825} 
+INSTRUCTIONS&Show instructions. \\
+\hline
+
+\raisebox{\heightof{T}}[0pt][0pt]{\index{EXIT@{EXIT}!game\_types.h@{game\_types.h}}\index{game\_types.h@{game\_types.h}!EXIT@{EXIT}}}\Hypertarget{game__types_8h_a738419ee04f7ab8147651b3c9cc05bdca7a10b5d68d31711288e1fe0fa17dbf4f}\label{game__types_8h_a738419ee04f7ab8147651b3c9cc05bdca7a10b5d68d31711288e1fe0fa17dbf4f} 
+EXIT&Exit the game. \\
+\hline
+
+\end{DoxyEnumFields}

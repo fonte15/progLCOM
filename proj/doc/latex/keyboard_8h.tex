@@ -1,0 +1,59 @@
+\doxysection{controller/keyboard/keyboard.h File Reference}
+\hypertarget{keyboard_8h}{}\label{keyboard_8h}\index{controller/keyboard/keyboard.h@{controller/keyboard/keyboard.h}}
+{\ttfamily \#include $<$lcom/lcf.\+h$>$}\newline
+{\ttfamily \#include "{}controller/utils.\+h"{}}\newline
+{\ttfamily \#include "{}i8042.\+h"{}}\newline
+\doxysubsubsection*{Functions}
+\begin{DoxyCompactItemize}
+\item 
+void \mbox{\hyperlink{keyboard_8h_ab9e6ed7960d60aa4834f2038247d4536}{kbc\+\_\+ih}} ()
+\item 
+int \mbox{\hyperlink{keyboard_8h_ad7a7a1287d9dd5aeb44b2266e33fab96}{keyboard\+\_\+subscribe\+\_\+interrupts}} (uint8\+\_\+t \texorpdfstring{$\ast$}{*}bit\+\_\+no)
+\item 
+int \mbox{\hyperlink{keyboard_8h_a608e970c5d30257d983bc07f80e0ec7a}{keyboard\+\_\+unsubscribe\+\_\+interrupts}} ()
+\item 
+int \mbox{\hyperlink{keyboard_8h_a72b0d448725ee30f98a6fa498570c403}{kbc\+\_\+reenable\+\_\+interrupts}} ()
+\item 
+int \mbox{\hyperlink{keyboard_8h_ac97f9f1ba9e76deadc80c099fe9f60c9}{write\+\_\+command\+\_\+\+KBC}} (uint8\+\_\+t port, uint8\+\_\+t command)
+\item 
+int \mbox{\hyperlink{keyboard_8h_a525632a39e6cfef65e1ac467c5767544}{read\+\_\+command\+\_\+\+KBC}} (uint8\+\_\+t port, uint8\+\_\+t \texorpdfstring{$\ast$}{*}command)
+\end{DoxyCompactItemize}
+
+
+\doxysubsection{Function Documentation}
+\Hypertarget{keyboard_8h_ab9e6ed7960d60aa4834f2038247d4536}\index{keyboard.h@{keyboard.h}!kbc\_ih@{kbc\_ih}}
+\index{kbc\_ih@{kbc\_ih}!keyboard.h@{keyboard.h}}
+\doxysubsubsection{\texorpdfstring{kbc\_ih()}{kbc\_ih()}}
+{\footnotesize\ttfamily \label{keyboard_8h_ab9e6ed7960d60aa4834f2038247d4536} 
+void kbc\+\_\+ih (\begin{DoxyParamCaption}{}{}\end{DoxyParamCaption})}
+
+\Hypertarget{keyboard_8h_a72b0d448725ee30f98a6fa498570c403}\index{keyboard.h@{keyboard.h}!kbc\_reenable\_interrupts@{kbc\_reenable\_interrupts}}
+\index{kbc\_reenable\_interrupts@{kbc\_reenable\_interrupts}!keyboard.h@{keyboard.h}}
+\doxysubsubsection{\texorpdfstring{kbc\_reenable\_interrupts()}{kbc\_reenable\_interrupts()}}
+{\footnotesize\ttfamily \label{keyboard_8h_a72b0d448725ee30f98a6fa498570c403} 
+int kbc\+\_\+reenable\+\_\+interrupts (\begin{DoxyParamCaption}{}{}\end{DoxyParamCaption})}
+
+\Hypertarget{keyboard_8h_ad7a7a1287d9dd5aeb44b2266e33fab96}\index{keyboard.h@{keyboard.h}!keyboard\_subscribe\_interrupts@{keyboard\_subscribe\_interrupts}}
+\index{keyboard\_subscribe\_interrupts@{keyboard\_subscribe\_interrupts}!keyboard.h@{keyboard.h}}
+\doxysubsubsection{\texorpdfstring{keyboard\_subscribe\_interrupts()}{keyboard\_subscribe\_interrupts()}}
+{\footnotesize\ttfamily \label{keyboard_8h_ad7a7a1287d9dd5aeb44b2266e33fab96} 
+int keyboard\+\_\+subscribe\+\_\+interrupts (\begin{DoxyParamCaption}\item[{uint8\+\_\+t \texorpdfstring{$\ast$}{*}}]{bit\+\_\+no}{}\end{DoxyParamCaption})}
+
+\Hypertarget{keyboard_8h_a608e970c5d30257d983bc07f80e0ec7a}\index{keyboard.h@{keyboard.h}!keyboard\_unsubscribe\_interrupts@{keyboard\_unsubscribe\_interrupts}}
+\index{keyboard\_unsubscribe\_interrupts@{keyboard\_unsubscribe\_interrupts}!keyboard.h@{keyboard.h}}
+\doxysubsubsection{\texorpdfstring{keyboard\_unsubscribe\_interrupts()}{keyboard\_unsubscribe\_interrupts()}}
+{\footnotesize\ttfamily \label{keyboard_8h_a608e970c5d30257d983bc07f80e0ec7a} 
+int keyboard\+\_\+unsubscribe\+\_\+interrupts (\begin{DoxyParamCaption}{}{}\end{DoxyParamCaption})}
+
+\Hypertarget{keyboard_8h_a525632a39e6cfef65e1ac467c5767544}\index{keyboard.h@{keyboard.h}!read\_command\_KBC@{read\_command\_KBC}}
+\index{read\_command\_KBC@{read\_command\_KBC}!keyboard.h@{keyboard.h}}
+\doxysubsubsection{\texorpdfstring{read\_command\_KBC()}{read\_command\_KBC()}}
+{\footnotesize\ttfamily \label{keyboard_8h_a525632a39e6cfef65e1ac467c5767544} 
+int read\+\_\+command\+\_\+\+KBC (\begin{DoxyParamCaption}\item[{uint8\+\_\+t}]{port}{, }\item[{uint8\+\_\+t \texorpdfstring{$\ast$}{*}}]{command}{}\end{DoxyParamCaption})}
+
+\Hypertarget{keyboard_8h_ac97f9f1ba9e76deadc80c099fe9f60c9}\index{keyboard.h@{keyboard.h}!write\_command\_KBC@{write\_command\_KBC}}
+\index{write\_command\_KBC@{write\_command\_KBC}!keyboard.h@{keyboard.h}}
+\doxysubsubsection{\texorpdfstring{write\_command\_KBC()}{write\_command\_KBC()}}
+{\footnotesize\ttfamily \label{keyboard_8h_ac97f9f1ba9e76deadc80c099fe9f60c9} 
+int write\+\_\+command\+\_\+\+KBC (\begin{DoxyParamCaption}\item[{uint8\+\_\+t}]{port}{, }\item[{uint8\+\_\+t}]{command}{}\end{DoxyParamCaption})}
+

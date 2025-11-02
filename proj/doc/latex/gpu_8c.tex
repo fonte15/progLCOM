@@ -1,0 +1,79 @@
+\doxysection{controller/video/gpu.c File Reference}
+\hypertarget{gpu_8c}{}\label{gpu_8c}\index{controller/video/gpu.c@{controller/video/gpu.c}}
+{\ttfamily \#include "{}gpu.\+h"{}}\newline
+\doxysubsubsection*{Functions}
+\begin{DoxyCompactItemize}
+\item 
+int \mbox{\hyperlink{gpu_8c_a16d73f78d19c944e160e8b3e7024f0cd}{set\+\_\+graphic\+\_\+mode}} (uint16\+\_\+t mode)
+\item 
+int \mbox{\hyperlink{gpu_8c_a882bd17aaa930f577c3cd8c929fa81d0}{set\+\_\+video\+\_\+mem}} (uint16\+\_\+t mode, uint8\+\_\+t \texorpdfstring{$\ast$}{*}\texorpdfstring{$\ast$}{*}video\+\_\+mem)
+\item 
+void \mbox{\hyperlink{gpu_8c_a090f1c130c849b712e17e0cca9ee2edd}{parse\+\_\+color}} (uint32\+\_\+t color, uint32\+\_\+t \texorpdfstring{$\ast$}{*}parsed\+\_\+color)
+\item 
+int \mbox{\hyperlink{gpu_8c_a8c2d4cdc941033477f923a47ad36c06f}{draw\+\_\+hline}} (uint16\+\_\+t x, uint16\+\_\+t y, uint16\+\_\+t len, uint32\+\_\+t color, uint8\+\_\+t \texorpdfstring{$\ast$}{*}video\+\_\+mem)
+\item 
+int \mbox{\hyperlink{gpu_8c_a55d8a2a2dbadca9018819c0dac968e1b}{paint\+\_\+pixel}} (uint16\+\_\+t x, uint16\+\_\+t y, uint32\+\_\+t color, uint8\+\_\+t \texorpdfstring{$\ast$}{*}video\+\_\+mem)
+\item 
+int \mbox{\hyperlink{gpu_8c_a03b85c635ec35255f95e85a205efe34b}{draw\+\_\+rectangle}} (uint16\+\_\+t x, uint16\+\_\+t y, uint16\+\_\+t width, uint16\+\_\+t height, uint32\+\_\+t color, uint8\+\_\+t \texorpdfstring{$\ast$}{*}video\+\_\+mem)
+\item 
+int \mbox{\hyperlink{gpu_8c_a5bca578394f002ea5f56a37583e948ca}{draw\+\_\+xpm}} (uint8\+\_\+t \texorpdfstring{$\ast$}{*}xpm\+\_\+map, xpm\+\_\+image\+\_\+t img, uint16\+\_\+t x, uint16\+\_\+t y, uint8\+\_\+t \texorpdfstring{$\ast$}{*}video\+\_\+mem)
+\end{DoxyCompactItemize}
+\doxysubsubsection*{Variables}
+\begin{DoxyCompactItemize}
+\item 
+vbe\+\_\+mode\+\_\+info\+\_\+t \mbox{\hyperlink{gpu_8c_a7711b1ebe1b9fd81b0fffba46f6715ee}{vbe\+\_\+mode\+\_\+info}}
+\end{DoxyCompactItemize}
+
+
+\doxysubsection{Function Documentation}
+\Hypertarget{gpu_8c_a8c2d4cdc941033477f923a47ad36c06f}\index{gpu.c@{gpu.c}!draw\_hline@{draw\_hline}}
+\index{draw\_hline@{draw\_hline}!gpu.c@{gpu.c}}
+\doxysubsubsection{\texorpdfstring{draw\_hline()}{draw\_hline()}}
+{\footnotesize\ttfamily \label{gpu_8c_a8c2d4cdc941033477f923a47ad36c06f} 
+int draw\+\_\+hline (\begin{DoxyParamCaption}\item[{uint16\+\_\+t}]{x}{, }\item[{uint16\+\_\+t}]{y}{, }\item[{uint16\+\_\+t}]{len}{, }\item[{uint32\+\_\+t}]{color}{, }\item[{uint8\+\_\+t \texorpdfstring{$\ast$}{*}}]{video\+\_\+mem}{}\end{DoxyParamCaption})}
+
+\Hypertarget{gpu_8c_a03b85c635ec35255f95e85a205efe34b}\index{gpu.c@{gpu.c}!draw\_rectangle@{draw\_rectangle}}
+\index{draw\_rectangle@{draw\_rectangle}!gpu.c@{gpu.c}}
+\doxysubsubsection{\texorpdfstring{draw\_rectangle()}{draw\_rectangle()}}
+{\footnotesize\ttfamily \label{gpu_8c_a03b85c635ec35255f95e85a205efe34b} 
+int draw\+\_\+rectangle (\begin{DoxyParamCaption}\item[{uint16\+\_\+t}]{x}{, }\item[{uint16\+\_\+t}]{y}{, }\item[{uint16\+\_\+t}]{width}{, }\item[{uint16\+\_\+t}]{height}{, }\item[{uint32\+\_\+t}]{color}{, }\item[{uint8\+\_\+t \texorpdfstring{$\ast$}{*}}]{video\+\_\+mem}{}\end{DoxyParamCaption})}
+
+\Hypertarget{gpu_8c_a5bca578394f002ea5f56a37583e948ca}\index{gpu.c@{gpu.c}!draw\_xpm@{draw\_xpm}}
+\index{draw\_xpm@{draw\_xpm}!gpu.c@{gpu.c}}
+\doxysubsubsection{\texorpdfstring{draw\_xpm()}{draw\_xpm()}}
+{\footnotesize\ttfamily \label{gpu_8c_a5bca578394f002ea5f56a37583e948ca} 
+int draw\+\_\+xpm (\begin{DoxyParamCaption}\item[{uint8\+\_\+t \texorpdfstring{$\ast$}{*}}]{xpm\+\_\+map}{, }\item[{xpm\+\_\+image\+\_\+t}]{img}{, }\item[{uint16\+\_\+t}]{x}{, }\item[{uint16\+\_\+t}]{y}{, }\item[{uint8\+\_\+t \texorpdfstring{$\ast$}{*}}]{video\+\_\+mem}{}\end{DoxyParamCaption})}
+
+\Hypertarget{gpu_8c_a55d8a2a2dbadca9018819c0dac968e1b}\index{gpu.c@{gpu.c}!paint\_pixel@{paint\_pixel}}
+\index{paint\_pixel@{paint\_pixel}!gpu.c@{gpu.c}}
+\doxysubsubsection{\texorpdfstring{paint\_pixel()}{paint\_pixel()}}
+{\footnotesize\ttfamily \label{gpu_8c_a55d8a2a2dbadca9018819c0dac968e1b} 
+int paint\+\_\+pixel (\begin{DoxyParamCaption}\item[{uint16\+\_\+t}]{x}{, }\item[{uint16\+\_\+t}]{y}{, }\item[{uint32\+\_\+t}]{color}{, }\item[{uint8\+\_\+t \texorpdfstring{$\ast$}{*}}]{video\+\_\+mem}{}\end{DoxyParamCaption})}
+
+\Hypertarget{gpu_8c_a090f1c130c849b712e17e0cca9ee2edd}\index{gpu.c@{gpu.c}!parse\_color@{parse\_color}}
+\index{parse\_color@{parse\_color}!gpu.c@{gpu.c}}
+\doxysubsubsection{\texorpdfstring{parse\_color()}{parse\_color()}}
+{\footnotesize\ttfamily \label{gpu_8c_a090f1c130c849b712e17e0cca9ee2edd} 
+void parse\+\_\+color (\begin{DoxyParamCaption}\item[{uint32\+\_\+t}]{color}{, }\item[{uint32\+\_\+t \texorpdfstring{$\ast$}{*}}]{parsed\+\_\+color}{}\end{DoxyParamCaption})}
+
+\Hypertarget{gpu_8c_a16d73f78d19c944e160e8b3e7024f0cd}\index{gpu.c@{gpu.c}!set\_graphic\_mode@{set\_graphic\_mode}}
+\index{set\_graphic\_mode@{set\_graphic\_mode}!gpu.c@{gpu.c}}
+\doxysubsubsection{\texorpdfstring{set\_graphic\_mode()}{set\_graphic\_mode()}}
+{\footnotesize\ttfamily \label{gpu_8c_a16d73f78d19c944e160e8b3e7024f0cd} 
+int set\+\_\+graphic\+\_\+mode (\begin{DoxyParamCaption}\item[{uint16\+\_\+t}]{mode}{}\end{DoxyParamCaption})}
+
+\Hypertarget{gpu_8c_a882bd17aaa930f577c3cd8c929fa81d0}\index{gpu.c@{gpu.c}!set\_video\_mem@{set\_video\_mem}}
+\index{set\_video\_mem@{set\_video\_mem}!gpu.c@{gpu.c}}
+\doxysubsubsection{\texorpdfstring{set\_video\_mem()}{set\_video\_mem()}}
+{\footnotesize\ttfamily \label{gpu_8c_a882bd17aaa930f577c3cd8c929fa81d0} 
+int set\+\_\+video\+\_\+mem (\begin{DoxyParamCaption}\item[{uint16\+\_\+t}]{mode}{, }\item[{uint8\+\_\+t \texorpdfstring{$\ast$}{*}\texorpdfstring{$\ast$}{*}}]{video\+\_\+mem}{}\end{DoxyParamCaption})}
+
+
+
+\doxysubsection{Variable Documentation}
+\Hypertarget{gpu_8c_a7711b1ebe1b9fd81b0fffba46f6715ee}\index{gpu.c@{gpu.c}!vbe\_mode\_info@{vbe\_mode\_info}}
+\index{vbe\_mode\_info@{vbe\_mode\_info}!gpu.c@{gpu.c}}
+\doxysubsubsection{\texorpdfstring{vbe\_mode\_info}{vbe\_mode\_info}}
+{\footnotesize\ttfamily \label{gpu_8c_a7711b1ebe1b9fd81b0fffba46f6715ee} 
+vbe\+\_\+mode\+\_\+info\+\_\+t vbe\+\_\+mode\+\_\+info}
+

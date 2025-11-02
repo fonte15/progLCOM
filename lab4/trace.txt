@@ -1,0 +1,25 @@
+@lcflib.a:2019, lcf_start
+  mouse_test_packet(cnt)
+> mouse_test_packet(100)
+  @mouse.c:9, mouse_subscribe_interrupts
+    sys_irqsetpolicy(MOUSE_IRQ_LINE, IRQ_REENABLE | IRQ_EXCLUSIVE, &mouse_hook_id)
+  > sys_irqsetpolicy(12, 3, addr: 0x822dd94 [3])
+  < sys_irqsetpolicy(12, 3, addr: 0x822dd94 [10]) -> (ret: 0)
+  @lab4.c:53, mouse_test_packet
+    mouse_enable_data_reporting()
+  @lab4.c:62, mouse_test_packet
+    driver_receive(ANY, &msg, &ipc_status)
+  > driver_receive(ANY, addr: 0xeffff6b0, addr: 0xeffff6f8)
+  < driver_receive(<[HARDWARE: 0b0000000000000000000000000000000000000000000000000000000000001000]>)
+  @lab4.c:71, mouse_test_packet
+    mouse_ih()
+    @./utils.c:24, util_sys_inb
+      sys_inb(port, &val)
+    > sys_inb(0x64, addr: 0xeffff5a8)
+    < sys_inb(0x64, addr: 0xeffff5a8 [0x1c = 0b00011100])
+    @mouse.c:24, mouse_ih
+      printf("[KBC_ST_REG ERROR] OUTPUT BUFFER EMPTY\n")
+      "[KBC_ST_REG ERROR] OUTPUT BUFFER EMPTY"
+  @lab4.c:62, mouse_test_packet
+    driver_receive(ANY, &msg, &ipc_status)
+  > driver_receive(ANY, addr: 0xeffff6b0, addr: 0xeffff6f8)

@@ -1,0 +1,38 @@
+# Project related configuration
+PROJECT_NAME           = "Snake Game LCOM"
+PROJECT_BRIEF          = "A simple Snake game implemented in C using Minix 3 and LCOM framework"
+OUTPUT_DIRECTORY       = doc
+INPUT                  = ../src/view/view.c \
+                         ../src/main.c \
+                         ../src/model/game_types.h \
+                         ../src/model/game.c
+FILE_PATTERNS          = *.c *.h
+RECURSIVE              = NO
+
+# Documentation output
+GENERATE_HTML          = YES
+GENERATE_LATEX         = NO
+
+# Extracting documentation
+EXTRACT_ALL            = YES
+EXTRACT_PRIVATE        = YES
+EXTRACT_STATIC         = YES
+EXTRACT_LOCAL_METHODS  = YES
+EXTRACT_ANON_NSPACES   = YES
+
+# Source code browsing
+SOURCE_BROWSER         = YES
+INLINE_SOURCES         = YES
+REFERENCED_BY_RELATION = YES
+REFERENCES_RELATION    = YES
+
+# HTML output configuration
+HTML_OUTPUT            = html
+HTML_COLORSTYLE_HUE    = 220
+HTML_TIMESTAMP         = YES
+HTML_DYNAMIC_SECTIONS  = YES
+
+# Misc
+QUIET                  = NO
+WARN_IF_UNDOCUMENTED   = YES
+WARN_NO_PARAMDOC       = YES

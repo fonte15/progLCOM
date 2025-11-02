@@ -1,0 +1,144 @@
+\doxysection{controller/keyboard/i8042.h File Reference}
+\hypertarget{i8042_8h}{}\label{i8042_8h}\index{controller/keyboard/i8042.h@{controller/keyboard/i8042.h}}
+\doxysubsubsection*{Macros}
+\begin{DoxyCompactItemize}
+\item 
+\#define \mbox{\hyperlink{i8042_8h_a5be47a30642504a5c99772bbe482c8fc}{KBC\+\_\+\+IRQ\+\_\+\+LINE}}~1
+\item 
+\#define \mbox{\hyperlink{i8042_8h_a6f977b36b770dca3092d0bdf8c949cfe}{KBC\+\_\+\+ST\+\_\+\+REG}}~0x64
+\item 
+\#define \mbox{\hyperlink{i8042_8h_a6d57c7927a10f638c83046b52c8caac9}{KBC\+\_\+\+CMD\+\_\+\+REG}}~0x64
+\item 
+\#define \mbox{\hyperlink{i8042_8h_a1ccde68b2b6d4e45b50eef1403e10bb7}{KBC\+\_\+\+OUT\+\_\+\+BUF}}~0x60
+\item 
+\#define \mbox{\hyperlink{i8042_8h_a595a5cad2d3c793963da50865b2c1b47}{KBC\+\_\+\+READ\+\_\+\+CMD}}~0x20
+\item 
+\#define \mbox{\hyperlink{i8042_8h_a53ccdcd2790f8619f39eb37d09eab397}{ESC\+\_\+\+SCANCODE}}~0x81
+\item 
+\#define \mbox{\hyperlink{i8042_8h_ac6b47609a951e77244ef2be1691c298a}{BREAK\+\_\+\+CODE}}~BIT(7)
+\item 
+\#define \mbox{\hyperlink{i8042_8h_ab427e6926fcc47eb1c02c1f78162b6f6}{TWO\+\_\+\+BYTES}}~0x\+E0
+\item 
+\#define \mbox{\hyperlink{i8042_8h_a1a522aa19bcb695a9df30032a893bee3}{DELAY\+\_\+\+US}}~20000
+\item 
+\#define \mbox{\hyperlink{i8042_8h_a1ec26f7b582f7c28df4ba3aec6c57f07}{UP\+\_\+\+ARROW\+\_\+\+MAKE}}~0x48
+\item 
+\#define \mbox{\hyperlink{i8042_8h_a2536fefd72e6fdc8a94b67e75f1a40d1}{RIGHT\+\_\+\+ARROW\+\_\+\+MAKE}}~0x4D
+\item 
+\#define \mbox{\hyperlink{i8042_8h_ae3dc1edafe2b82c91cdec253668a29fd}{LEFT\+\_\+\+ARROW\+\_\+\+MAKE}}~0x4B
+\item 
+\#define \mbox{\hyperlink{i8042_8h_a8206e6a537a9bb6827f621317741beaf}{DOWN\+\_\+\+ARROW\+\_\+\+MAKE}}~0x50
+\item 
+\#define \mbox{\hyperlink{i8042_8h_a39dc690d592fb207f7ffdd79a212b59b}{ENTER\+\_\+\+MAKE}}~0x1C
+\item 
+\#define \mbox{\hyperlink{i8042_8h_ace8d1d82b15ad6363a0026421bc87fd6}{P\+\_\+\+MAKE}}~0x19
+\item 
+\#define \mbox{\hyperlink{i8042_8h_a124c06c60ba6b840260900c1fa975163}{I\+\_\+\+MAKE}}~0x17
+\item 
+\#define \mbox{\hyperlink{i8042_8h_a168fd0a54619731c76c386a7f1bde2b1}{ESC\+\_\+\+MAKE}}~0x01
+\end{DoxyCompactItemize}
+
+
+\doxysubsection{Macro Definition Documentation}
+\Hypertarget{i8042_8h_ac6b47609a951e77244ef2be1691c298a}\index{i8042.h@{i8042.h}!BREAK\_CODE@{BREAK\_CODE}}
+\index{BREAK\_CODE@{BREAK\_CODE}!i8042.h@{i8042.h}}
+\doxysubsubsection{\texorpdfstring{BREAK\_CODE}{BREAK\_CODE}}
+{\footnotesize\ttfamily \label{i8042_8h_ac6b47609a951e77244ef2be1691c298a} 
+\#define BREAK\+\_\+\+CODE~BIT(7)}
+
+\Hypertarget{i8042_8h_a1a522aa19bcb695a9df30032a893bee3}\index{i8042.h@{i8042.h}!DELAY\_US@{DELAY\_US}}
+\index{DELAY\_US@{DELAY\_US}!i8042.h@{i8042.h}}
+\doxysubsubsection{\texorpdfstring{DELAY\_US}{DELAY\_US}}
+{\footnotesize\ttfamily \label{i8042_8h_a1a522aa19bcb695a9df30032a893bee3} 
+\#define DELAY\+\_\+\+US~20000}
+
+\Hypertarget{i8042_8h_a8206e6a537a9bb6827f621317741beaf}\index{i8042.h@{i8042.h}!DOWN\_ARROW\_MAKE@{DOWN\_ARROW\_MAKE}}
+\index{DOWN\_ARROW\_MAKE@{DOWN\_ARROW\_MAKE}!i8042.h@{i8042.h}}
+\doxysubsubsection{\texorpdfstring{DOWN\_ARROW\_MAKE}{DOWN\_ARROW\_MAKE}}
+{\footnotesize\ttfamily \label{i8042_8h_a8206e6a537a9bb6827f621317741beaf} 
+\#define DOWN\+\_\+\+ARROW\+\_\+\+MAKE~0x50}
+
+\Hypertarget{i8042_8h_a39dc690d592fb207f7ffdd79a212b59b}\index{i8042.h@{i8042.h}!ENTER\_MAKE@{ENTER\_MAKE}}
+\index{ENTER\_MAKE@{ENTER\_MAKE}!i8042.h@{i8042.h}}
+\doxysubsubsection{\texorpdfstring{ENTER\_MAKE}{ENTER\_MAKE}}
+{\footnotesize\ttfamily \label{i8042_8h_a39dc690d592fb207f7ffdd79a212b59b} 
+\#define ENTER\+\_\+\+MAKE~0x1C}
+
+\Hypertarget{i8042_8h_a168fd0a54619731c76c386a7f1bde2b1}\index{i8042.h@{i8042.h}!ESC\_MAKE@{ESC\_MAKE}}
+\index{ESC\_MAKE@{ESC\_MAKE}!i8042.h@{i8042.h}}
+\doxysubsubsection{\texorpdfstring{ESC\_MAKE}{ESC\_MAKE}}
+{\footnotesize\ttfamily \label{i8042_8h_a168fd0a54619731c76c386a7f1bde2b1} 
+\#define ESC\+\_\+\+MAKE~0x01}
+
+\Hypertarget{i8042_8h_a53ccdcd2790f8619f39eb37d09eab397}\index{i8042.h@{i8042.h}!ESC\_SCANCODE@{ESC\_SCANCODE}}
+\index{ESC\_SCANCODE@{ESC\_SCANCODE}!i8042.h@{i8042.h}}
+\doxysubsubsection{\texorpdfstring{ESC\_SCANCODE}{ESC\_SCANCODE}}
+{\footnotesize\ttfamily \label{i8042_8h_a53ccdcd2790f8619f39eb37d09eab397} 
+\#define ESC\+\_\+\+SCANCODE~0x81}
+
+\Hypertarget{i8042_8h_a124c06c60ba6b840260900c1fa975163}\index{i8042.h@{i8042.h}!I\_MAKE@{I\_MAKE}}
+\index{I\_MAKE@{I\_MAKE}!i8042.h@{i8042.h}}
+\doxysubsubsection{\texorpdfstring{I\_MAKE}{I\_MAKE}}
+{\footnotesize\ttfamily \label{i8042_8h_a124c06c60ba6b840260900c1fa975163} 
+\#define I\+\_\+\+MAKE~0x17}
+
+\Hypertarget{i8042_8h_a6d57c7927a10f638c83046b52c8caac9}\index{i8042.h@{i8042.h}!KBC\_CMD\_REG@{KBC\_CMD\_REG}}
+\index{KBC\_CMD\_REG@{KBC\_CMD\_REG}!i8042.h@{i8042.h}}
+\doxysubsubsection{\texorpdfstring{KBC\_CMD\_REG}{KBC\_CMD\_REG}}
+{\footnotesize\ttfamily \label{i8042_8h_a6d57c7927a10f638c83046b52c8caac9} 
+\#define KBC\+\_\+\+CMD\+\_\+\+REG~0x64}
+
+\Hypertarget{i8042_8h_a5be47a30642504a5c99772bbe482c8fc}\index{i8042.h@{i8042.h}!KBC\_IRQ\_LINE@{KBC\_IRQ\_LINE}}
+\index{KBC\_IRQ\_LINE@{KBC\_IRQ\_LINE}!i8042.h@{i8042.h}}
+\doxysubsubsection{\texorpdfstring{KBC\_IRQ\_LINE}{KBC\_IRQ\_LINE}}
+{\footnotesize\ttfamily \label{i8042_8h_a5be47a30642504a5c99772bbe482c8fc} 
+\#define KBC\+\_\+\+IRQ\+\_\+\+LINE~1}
+
+\Hypertarget{i8042_8h_a1ccde68b2b6d4e45b50eef1403e10bb7}\index{i8042.h@{i8042.h}!KBC\_OUT\_BUF@{KBC\_OUT\_BUF}}
+\index{KBC\_OUT\_BUF@{KBC\_OUT\_BUF}!i8042.h@{i8042.h}}
+\doxysubsubsection{\texorpdfstring{KBC\_OUT\_BUF}{KBC\_OUT\_BUF}}
+{\footnotesize\ttfamily \label{i8042_8h_a1ccde68b2b6d4e45b50eef1403e10bb7} 
+\#define KBC\+\_\+\+OUT\+\_\+\+BUF~0x60}
+
+\Hypertarget{i8042_8h_a595a5cad2d3c793963da50865b2c1b47}\index{i8042.h@{i8042.h}!KBC\_READ\_CMD@{KBC\_READ\_CMD}}
+\index{KBC\_READ\_CMD@{KBC\_READ\_CMD}!i8042.h@{i8042.h}}
+\doxysubsubsection{\texorpdfstring{KBC\_READ\_CMD}{KBC\_READ\_CMD}}
+{\footnotesize\ttfamily \label{i8042_8h_a595a5cad2d3c793963da50865b2c1b47} 
+\#define KBC\+\_\+\+READ\+\_\+\+CMD~0x20}
+
+\Hypertarget{i8042_8h_a6f977b36b770dca3092d0bdf8c949cfe}\index{i8042.h@{i8042.h}!KBC\_ST\_REG@{KBC\_ST\_REG}}
+\index{KBC\_ST\_REG@{KBC\_ST\_REG}!i8042.h@{i8042.h}}
+\doxysubsubsection{\texorpdfstring{KBC\_ST\_REG}{KBC\_ST\_REG}}
+{\footnotesize\ttfamily \label{i8042_8h_a6f977b36b770dca3092d0bdf8c949cfe} 
+\#define KBC\+\_\+\+ST\+\_\+\+REG~0x64}
+
+\Hypertarget{i8042_8h_ae3dc1edafe2b82c91cdec253668a29fd}\index{i8042.h@{i8042.h}!LEFT\_ARROW\_MAKE@{LEFT\_ARROW\_MAKE}}
+\index{LEFT\_ARROW\_MAKE@{LEFT\_ARROW\_MAKE}!i8042.h@{i8042.h}}
+\doxysubsubsection{\texorpdfstring{LEFT\_ARROW\_MAKE}{LEFT\_ARROW\_MAKE}}
+{\footnotesize\ttfamily \label{i8042_8h_ae3dc1edafe2b82c91cdec253668a29fd} 
+\#define LEFT\+\_\+\+ARROW\+\_\+\+MAKE~0x4B}
+
+\Hypertarget{i8042_8h_ace8d1d82b15ad6363a0026421bc87fd6}\index{i8042.h@{i8042.h}!P\_MAKE@{P\_MAKE}}
+\index{P\_MAKE@{P\_MAKE}!i8042.h@{i8042.h}}
+\doxysubsubsection{\texorpdfstring{P\_MAKE}{P\_MAKE}}
+{\footnotesize\ttfamily \label{i8042_8h_ace8d1d82b15ad6363a0026421bc87fd6} 
+\#define P\+\_\+\+MAKE~0x19}
+
+\Hypertarget{i8042_8h_a2536fefd72e6fdc8a94b67e75f1a40d1}\index{i8042.h@{i8042.h}!RIGHT\_ARROW\_MAKE@{RIGHT\_ARROW\_MAKE}}
+\index{RIGHT\_ARROW\_MAKE@{RIGHT\_ARROW\_MAKE}!i8042.h@{i8042.h}}
+\doxysubsubsection{\texorpdfstring{RIGHT\_ARROW\_MAKE}{RIGHT\_ARROW\_MAKE}}
+{\footnotesize\ttfamily \label{i8042_8h_a2536fefd72e6fdc8a94b67e75f1a40d1} 
+\#define RIGHT\+\_\+\+ARROW\+\_\+\+MAKE~0x4D}
+
+\Hypertarget{i8042_8h_ab427e6926fcc47eb1c02c1f78162b6f6}\index{i8042.h@{i8042.h}!TWO\_BYTES@{TWO\_BYTES}}
+\index{TWO\_BYTES@{TWO\_BYTES}!i8042.h@{i8042.h}}
+\doxysubsubsection{\texorpdfstring{TWO\_BYTES}{TWO\_BYTES}}
+{\footnotesize\ttfamily \label{i8042_8h_ab427e6926fcc47eb1c02c1f78162b6f6} 
+\#define TWO\+\_\+\+BYTES~0x\+E0}
+
+\Hypertarget{i8042_8h_a1ec26f7b582f7c28df4ba3aec6c57f07}\index{i8042.h@{i8042.h}!UP\_ARROW\_MAKE@{UP\_ARROW\_MAKE}}
+\index{UP\_ARROW\_MAKE@{UP\_ARROW\_MAKE}!i8042.h@{i8042.h}}
+\doxysubsubsection{\texorpdfstring{UP\_ARROW\_MAKE}{UP\_ARROW\_MAKE}}
+{\footnotesize\ttfamily \label{i8042_8h_a1ec26f7b582f7c28df4ba3aec6c57f07} 
+\#define UP\+\_\+\+ARROW\+\_\+\+MAKE~0x48}
+

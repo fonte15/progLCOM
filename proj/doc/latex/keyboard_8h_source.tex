@@ -1,0 +1,27 @@
+\doxysection{keyboard.\+h}
+\hypertarget{keyboard_8h_source}{}\label{keyboard_8h_source}\index{controller/keyboard/keyboard.h@{controller/keyboard/keyboard.h}}
+\mbox{\hyperlink{keyboard_8h}{Go to the documentation of this file.}}
+\begin{DoxyCode}{0}
+\DoxyCodeLine{00001\ \textcolor{preprocessor}{\#ifndef\ \_\_KEYBOARD\_H}}
+\DoxyCodeLine{00002\ \textcolor{preprocessor}{\#define\ \_\_KEYBOARD\_H}}
+\DoxyCodeLine{00003\ }
+\DoxyCodeLine{00004\ \textcolor{preprocessor}{\#include\ <lcom/lcf.h>}}
+\DoxyCodeLine{00005\ }
+\DoxyCodeLine{00006\ \textcolor{preprocessor}{\#include\ "{}\mbox{\hyperlink{utils_8h}{controller/utils.h}}"{}}}
+\DoxyCodeLine{00007\ \textcolor{preprocessor}{\#include\ "{}\mbox{\hyperlink{i8042_8h}{i8042.h}}"{}}}
+\DoxyCodeLine{00008\ }
+\DoxyCodeLine{00009\ void\ (\mbox{\hyperlink{keyboard_8c_ab9e6ed7960d60aa4834f2038247d4536}{kbc\_ih}})();}
+\DoxyCodeLine{00010\ }
+\DoxyCodeLine{00011\ int\ (\mbox{\hyperlink{keyboard_8c_ad7a7a1287d9dd5aeb44b2266e33fab96}{keyboard\_subscribe\_interrupts}})(uint8\_t\ *bit\_no);}
+\DoxyCodeLine{00012\ }
+\DoxyCodeLine{00013\ int\ (\mbox{\hyperlink{keyboard_8c_a608e970c5d30257d983bc07f80e0ec7a}{keyboard\_unsubscribe\_interrupts}})();}
+\DoxyCodeLine{00014\ }
+\DoxyCodeLine{00015\ int\ (\mbox{\hyperlink{keyboard_8c_a72b0d448725ee30f98a6fa498570c403}{kbc\_reenable\_interrupts}})();}
+\DoxyCodeLine{00016\ }
+\DoxyCodeLine{00017\ int\ (\mbox{\hyperlink{keyboard_8c_ac97f9f1ba9e76deadc80c099fe9f60c9}{write\_command\_KBC}})(uint8\_t\ port,\ uint8\_t\ command);}
+\DoxyCodeLine{00018\ }
+\DoxyCodeLine{00019\ int\ (\mbox{\hyperlink{keyboard_8c_a525632a39e6cfef65e1ac467c5767544}{read\_command\_KBC}})(uint8\_t\ port,uint8\_t\ *command);}
+\DoxyCodeLine{00020\ }
+\DoxyCodeLine{00021\ \textcolor{preprocessor}{\#endif}}
+
+\end{DoxyCode}
